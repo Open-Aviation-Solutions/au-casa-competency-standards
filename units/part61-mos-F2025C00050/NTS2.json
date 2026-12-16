@@ -1,0 +1,84 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "137d2671-c97c-58e3-9a8d-fd4635b52a3e",
+  "reference": "NTS2",
+  "title": "Non-technical skills 2",
+  "description": "This unit describes the knowledge and skills required to recognise, direct and manage threats and errors during flight operations.",
+  "elements": [
+    {
+      "id": "dbb6a743-02db-5a2f-957c-5b4dcbb695da",
+      "reference": "NTS2.1",
+      "title": "Recognise and manage threats",
+      "criteria": [
+        {"id": "bcec8d46-e145-5799-997e-a34d03b79e23", "reference": "NTS2.1(a)", "text": "identify relevant environmental or operational threats that are likely to affect the safety of the flight;"},
+        {"id": "a2522593-76bc-5e3d-a75d-395523da1ad9", "reference": "NTS2.1(b)", "text": "identify when competing priorities and demands may represent a threat to the safety of the flight;"},
+        {"id": "199cbfba-9f79-5acd-8cf7-52af9ad968b4", "reference": "NTS2.1(c)", "text": "develop and implement countermeasures to manage threats;"},
+        {"id": "06f5b266-e6cc-5325-b854-162ae6b23e92", "reference": "NTS2.1(d)", "text": "monitor and assess flight progress to ensure a safe outcome, or modify actions when a safe outcome is not assured."}
+      ]
+    },
+    {
+      "id": "70fc60c5-01c3-51ad-9ed9-fec8dc5f6940",
+      "reference": "NTS2.2",
+      "title": "Recognise and manage errors",
+      "criteria": [
+        {"id": "23e46b3c-0411-5242-8ca3-3f9fe90c7ed7", "reference": "NTS2.2(a)", "text": "apply checklists and standard operating procedures to prevent aircraft handling, procedural or communication errors;"},
+        {"id": "41da1a39-5ba0-5443-a217-161a1e58a546", "reference": "NTS2.2(b)", "text": "identify committed errors before safety is affected or the aircraft enters an undesired state;"},
+        {
+          "id": "1340df2b-3952-5c59-9f28-3b5e2e00b28c",
+          "reference": "NTS2.2(c)",
+          "text": "monitor the following to collect and analyse information to identify potential or actual errors:",
+          "items": [
+            {"id": "7c16484b-0a94-5c9e-8ffa-3f3b86a67e38", "reference": "NTS2.2(c)(i)", "text": "aircraft systems using a systematic scan technique;"},
+            {"id": "7fd52668-713f-5240-a649-2386727591d0", "reference": "NTS2.2(c)(ii)", "text": "the flight environment;"},
+            {"id": "b1dd83cd-f433-53f8-ae97-773a1e499171", "reference": "NTS2.2(c)(iii)", "text": "other crew;"}
+          ]
+        },
+        {"id": "b9c4c129-deb2-5240-8bea-626c78aa533c", "reference": "NTS2.2(d)", "text": "implement countermeasures to prevent errors or take action in the time available to correct errors before the aircraft enters an undesired state."}
+      ]
+    },
+    {
+      "id": "15b34c07-52db-53e9-9e34-684d604bd6f7",
+      "reference": "NTS2.3",
+      "title": "Recognise and manage undesired aircraft state",
+      "criteria": [
+        {"id": "c6c6b8a3-1544-5287-8b70-5f4d70856d31", "reference": "NTS2.3(a)", "text": "recognise an undesired aircraft state;"},
+        {"id": "15628e03-8729-55ea-bf9a-4881ba8ad928", "reference": "NTS2.3(b)", "text": "prioritise tasks to ensure an undesired aircraft state is managed effectively;"},
+        {"id": "bb8e2a85-96f1-58dd-b6cc-2d79edf13d0b", "reference": "NTS2.3(c)", "text": "apply corrective actions to recover an undesired aircraft state in a safe and timely manner."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "330b5eab-b38f-5493-b0d2-5d87b819cd8b", "reference": "NTS2 3(a)", "text": "Reserved;"},
+    {"id": "d3c99c21-d0c8-592c-a0db-0495bf5fbedb", "reference": "NTS2 3(b)", "text": "simulated conditions may be used where appropriate."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "118a981b-4d67-523e-923a-be25beeabf9e", "reference": "NTS2 4(a)", "text": "effective communication under normal and non-normal circumstances;"},
+    {"id": "ce5cb2ad-8a37-5853-8f89-ce39720d817c", "reference": "NTS2 4(b)", "text": "threat and error management detailing processes that can be used to identify and mitigate or control threats and errors;"},
+    {"id": "2c12f226-6e5c-5862-894e-e4de58bb1c55", "reference": "NTS2 4(c)", "text": "the application of situational awareness to identifying real or potential environmental or operational threats to flight safety;"},
+    {
+      "id": "6a427fc1-1515-522a-aa95-73704e1d06b4",
+      "reference": "NTS2 4(d)",
+      "text": "developing and implementing plans of action for the following:",
+      "items": [
+        {"id": "3560a1c7-dbfb-5e64-9cc6-3ef55ff02b93", "reference": "NTS2 4(d)(i)", "text": "removing and mitigating threats;"},
+        {"id": "9e145186-2c14-5cc9-8b46-9c9a65812292", "reference": "NTS2 4(d)(ii)", "text": "removing and mitigating errors;"}
+      ]
+    },
+    {"id": "27174b9a-e30f-5c5a-b6ed-357e50fd2c1d", "reference": "NTS2 4(e)", "text": "undesired aircraft states, including prevention, identifying and controlling;"},
+    {"id": "e1ad1d7d-cb83-54f3-b581-5c577663a19c", "reference": "NTS2 4(f)", "text": "how an undesired aircraft state can develop from an unmanaged threat or error;"},
+    {"id": "eb64cb2a-ad21-5b52-b374-db72d37a2dd9", "reference": "NTS2 4(g)", "text": "what aspects of multi-crew operations (if applicable) can prevent an undesired aircraft state;"},
+    {"id": "730c6062-d508-5a05-a75b-c6429f78bfff", "reference": "NTS2 4(h)", "text": "use of checklists and standard operating procedures to prevent errors."},
+    {
+      "id": "f954aa62-d30a-52fe-b998-f5c18c7f9b6e",
+      "reference": "NTS2 4(i)",
+      "text": "task management, including:",
+      "items": [
+        {"id": "46e4a526-ea0e-5a95-a3ed-35382fad46ce", "reference": "NTS2 4(i)(i)", "text": "workload organisation and priority setting to ensure optimum safe outcome of the flight;"},
+        {"id": "70ef62ee-2273-5a68-84ff-d0d634bf78a8", "reference": "NTS2 4(i)(ii)", "text": "event planning to occur in a logical and sequential manner;"},
+        {"id": "76c0e8f1-e398-52a4-8a71-309d7b5b8a17", "reference": "NTS2 4(i)(iii)", "text": "anticipating events to ensure sufficient opportunity is available for completion;"},
+        {"id": "1900e674-52e0-5a60-a745-0f9ff2179202", "reference": "NTS2 4(i)(iv)", "text": "using technology to reduce workload and improve cognitive and manipulative activities;"},
+        {"id": "8d6a5776-39bb-59f0-aa50-2f3b58817c0f", "reference": "NTS2 4(i)(v)", "text": "task prioritisation and protection whilst filtering and managing real time information."}
+      ]
+    }
+  ]
+}

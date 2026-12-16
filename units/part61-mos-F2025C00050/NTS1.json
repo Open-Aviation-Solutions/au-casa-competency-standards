@@ -1,0 +1,75 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "e9a5d432-d1f8-536e-8884-6d4aa36e4985",
+  "reference": "NTS1",
+  "title": "Non-technical skills 1",
+  "description": "This unit describes the knowledge and skills required to manage a safe flight.",
+  "elements": [
+    {
+      "id": "6c8f2197-5967-529f-8bf7-b314ea27a1b3",
+      "reference": "NTS1.1",
+      "title": "Maintain effective lookout",
+      "criteria": [
+        {"id": "b9b6dd96-8604-582e-b5db-32bad02d2e2c", "reference": "NTS1.1(a)", "text": "maintain traffic separation using a systematic visual scan technique at a rate determined by traffic density, visibility and terrain;"},
+        {"id": "87d81f00-57e9-5967-9120-bff0ca2de624", "reference": "NTS1.1(b)", "text": "maintain radio listening watch and interpret transmissions to determine traffic location and intentions;"},
+        {"id": "4560edcd-2316-5a55-b43e-0ef0c3a2639d", "reference": "NTS1.1(c)", "text": "perform airspace-cleared procedure before commencing any manoeuvre."}
+      ]
+    },
+    {
+      "id": "e5a25852-f6db-5c6c-9710-df8171cc428c",
+      "reference": "NTS1.2",
+      "title": "Maintain situational awareness",
+      "criteria": [
+        {"id": "316ccc76-1db5-554c-a11b-d99a66b51ea1", "reference": "NTS1.2(a)", "text": "monitor all aircraft systems using a systematic scan technique;"},
+        {"id": "345f3a00-7144-5fa5-b350-f01c7ed9afc9", "reference": "NTS1.2(b)", "text": "collect information to facilitate ongoing system management;"},
+        {"id": "91ef56d6-50b6-54ea-92ad-f34afbf67e63", "reference": "NTS1.2(c)", "text": "monitor flight environment for deviations from planned operations;"},
+        {"id": "e2ead5f4-ae85-5c7a-a95e-944cddd7c2bf", "reference": "NTS1.2(d)", "text": "collect flight environment information to update planned operations."}
+      ]
+    },
+    {
+      "id": "d713a6cd-e40a-5d52-b56f-8a6d1e41106a",
+      "reference": "NTS1.3",
+      "title": "Assess situations and make decisions",
+      "criteria": [
+        {"id": "90de5e22-01bd-5483-92eb-68b6de1e588c", "reference": "NTS1.3(a)", "text": "identify problems;"},
+        {"id": "5b1069af-7916-5ec7-8328-3b05847c58e5", "reference": "NTS1.3(b)", "text": "analyse problems;"},
+        {"id": "4fb14242-dd67-5a54-9d4d-059c95980aea", "reference": "NTS1.3(c)", "text": "identify solutions;"},
+        {"id": "697bbb46-516d-5ecd-b246-f18f3d0c5885", "reference": "NTS1.3(d)", "text": "assess solutions and risks;"},
+        {"id": "fc27cf8b-fb26-5a68-b867-4ac00f36cffc", "reference": "NTS1.3(e)", "text": "decide on a course of action;"},
+        {"id": "f704ec5f-1971-56c5-885a-116116f6bd1e", "reference": "NTS1.3(f)", "text": "communicate plans of action (if appropriate);"},
+        {"id": "9d070201-9138-5541-973b-0796d382b828", "reference": "NTS1.3(g)", "text": "allocate tasks for action (if appropriate);"},
+        {"id": "a6dfc63e-1881-5170-9932-be77ba821b03", "reference": "NTS1.3(h)", "text": "take actions to achieve optimum outcomes for the operation;"},
+        {"id": "8d410855-8408-59d0-ba5d-feb062922061", "reference": "NTS1.3(i)", "text": "monitor progress against plan;"},
+        {"id": "c3a42113-c926-5f2c-95cb-2bb9b1f08f99", "reference": "NTS1.3(j)", "text": "re-evaluate plan to achieve optimum outcomes."}
+      ]
+    },
+    {
+      "id": "31ce04ad-8c1c-53c5-be03-355f3d80a155",
+      "reference": "NTS1.4",
+      "title": "Set priorities and manage tasks",
+      "criteria": [
+        {"id": "2ea8e7a6-2909-553e-b087-f16650bfe4e3", "reference": "NTS1.4(a)", "text": "organise workload and priorities to ensure optimum outcome of the flight;"},
+        {"id": "dca65ea0-5baf-584e-b97a-67c9e9da96a5", "reference": "NTS1.4(b)", "text": "plan events and tasks to occur sequentially;"},
+        {"id": "9f1fcccd-0b2b-557e-94f4-decdcfca2a56", "reference": "NTS1.4(c)", "text": "anticipate events and tasks to ensure sufficient opportunity for completion;"},
+        {"id": "55002fb2-4dd4-58e3-99c4-6cdbc4677715", "reference": "NTS1.4(d)", "text": "use technology to reduce workload and improve cognitive and manipulative activities."}
+      ]
+    },
+    {
+      "id": "561b009a-6005-50ef-b87b-ccd127257c2b",
+      "reference": "NTS1.5",
+      "title": "Maintain effective communications and interpersonal relationships",
+      "criteria": [
+        {"id": "fce6ec3e-07ad-576f-8ef7-490dafc89e27", "reference": "NTS1.5(a)", "text": "establish and maintain effective and efficient communications and interpersonal relationships with all stakeholders to ensure the optimum outcome of the flight;"},
+        {"id": "f2be8553-dc5b-5452-b3ce-ad2bb71c04e0", "reference": "NTS1.5(b)", "text": "define and explain objectives to stakeholders;"},
+        {"id": "c622420c-ef1d-59b9-ab41-48a70c46f3bf", "reference": "NTS1.5(c)", "text": "demonstrate a level of assertiveness that ensures the optimum completion of the flight."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "b48cc855-ec58-51c8-98ca-f92898108414", "reference": "NTS1 3(a)", "text": "simulated conditions may be used where appropriate."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "1bcc9bae-028d-5f34-ab68-f899bce4a59b", "reference": "NTS1 4(a)", "text": "effective communication under normal and non-normal circumstances;"},
+    {"id": "d2934fab-0455-53e6-a103-11de52e8527e", "reference": "NTS1 4(b)", "text": "task management."}
+  ]
+}

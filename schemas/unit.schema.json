@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Unit of competency",
+  "description": "One unit of competency from Part 61 MOS Schedule 2, as one compilation sets it out (MOS 8.5): `units/<source id>/<unit code>.json`. Each item has a stable id, kept when a later compilation renumbers it, and its reference in this compilation. Licensed under the Mozilla Public License 2.0 (https://mozilla.org/MPL/2.0/). What a schema cannot say (that the file sits under its source and is named for its unit, that references follow the MOS's numbering, and that no id is repeated in a compilation) is checked when the crate is built.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source", "id", "reference", "title", "description", "elements", "range_of_variables", "underpinning_knowledge"],
+  "properties": {
+    "source": {"description": "The id, in sources.json, of the compilation it was read from.", "type": "string"},
+    "id": {"$ref": "#/$defs/id"},
+    "reference": {"description": "The unit code.", "type": "string", "pattern": "^[A-Z][A-Z0-9-]*$"},
+    "title": {"type": "string", "minLength": 1},
+    "description": {"description": "Clause 1. A list in it is kept with its letters, a paragraph to a line.", "type": "string", "minLength": 1},
+    "elements": {
+      "description": "Clause 2.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "reference", "title", "criteria"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "reference": {"type": "string", "pattern": "^[A-Z][A-Z0-9-]*\\.[0-9]+$"},
+          "title": {"type": "string", "minLength": 1},
+          "lead_in": {"description": "Paragraphs set before the criteria, unlettered.", "type": "array", "items": {"type": "string", "minLength": 1}},
+          "criteria": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/item"}}
+        }
+      }
+    },
+    "range_of_variables": {"description": "Clause 3.", "type": "array", "items": {"$ref": "#/$defs/item"}},
+    "underpinning_knowledge": {"description": "Clause 4.", "type": "array", "items": {"$ref": "#/$defs/item"}}
+  },
+  "$defs": {
+    "id": {
+      "description": "A UUID, made at the item's first load as the UUIDv5, under the repository's namespace, of the register id of the compilation it first appeared in, a space, and its reference there.",
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "reference", "text"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "reference": {
+          "description": "`A3.2(d)`, `A3.2(d)(i)`, `A5.1(c)(iv)(A)`; `A3 3(a)` in clause 3 and `A3 4(a)` in clause 4.",
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9-]*(\\.[0-9]+| [34])(\\(z*[a-z]\\))(\\([ivxlcdm]+\\))?(\\(Z*[A-Z]\\))?$"
+        },
+        "text": {"description": "As the MOS words it, with its closing punctuation.", "type": "string", "minLength": 1},
+        "items": {"description": "The sub-items listed under it.", "type": "array", "minItems": 1, "items": {"$ref": "#/$defs/item"}}
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "id": "part61-mos-F2025C00050",
+      "kind": "mos-compilation",
+      "title": "Part 61 Manual of Standards Instrument 2014",
+      "reference": "F2014L01102",
+      "register_id": "F2025C00050",
+      "version": "Compilation No. 6, in force from 19 November 2024, taking into account amendments up to Part 61 Manual of Standards Amendment Instrument 2024 (No. 1); registered 14 January 2025",
+      "date": "2024-11-19",
+      "url": "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text",
+      "files": [
+        {"name": "Volume 2 (Schedule 2), the authorised PDF, read for the structure and the letters", "sha256": "349078015109efda48f1194bb28723f6da603349ea221cf5ec3c08fe2ad11685"},
+        {"name": "Volume 2 (Schedule 2), the Word file, read for the text", "sha256": "265e405d8efb8cd2efd39d0c94f084ba6d7bffd694f18aaccd3f31b69b8202ba"}
+      ],
+      "read": "2026-12-16",
+      "licence": "Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/), as the Federal Register of Legislation's terms of use (https://www.legislation.gov.au/terms-of-use) give it.",
+      "attribution": "Based on content from the Federal Register of Legislation at 16 December 2026. For the latest information on Australian Government legislation please go to https://www.legislation.gov.au.",
+      "changes": "Only the units of competency the RPL(A) sample syllabus plans are kept (C1 to C5, NTS1, NTS2, A1 to A6 and IFF), read into JSON: each item is given an id and a reference, and the letters the MOS sets before an item are its reference's last part rather than part of its text."
+    },
+    {
+      "id": "rpl-a-part-141-v2.1",
+      "kind": "sample-syllabus",
+      "title": "Recreational Pilot Licence - Aeroplane (including Flight Radio Endorsement), sample syllabus, Part 141",
+      "reference": "CASA-04-5345",
+      "version": "Planning matrix version 2.1 (June 2023); flight training and theory examination summary version 1.2 (October 2016)",
+      "date": "2023-06",
+      "url": "https://www.casa.gov.au/sites/default/files/2021-09/sample-syllabus-recreational-pilot-licence-aeroplane-part-141.zip",
+      "files": [
+        {"name": "sample-syllabus-recreational-pilot-licence-aeroplane-part-141.zip, as downloaded", "sha256": "3d687fe56774083a42d5c9061e88a0d3cf0608a40ab8b2a4937cc9389d79df21"},
+        {"name": "00_RPL(A) Planning Matrix V 2.1.DOCX, in the zip", "sha256": "f662633ddef6b5703024cb4909067400358ebcc324ae95aec92e5a115edc0cd2"},
+        {"name": "00_RPL(A) Flight Training & Theory Examination  Summary.DOCX, in the zip", "sha256": "e36c574e89e35ef9db0f5944c421745a86d7e813b814754807e5c286a2c7dcd2"}
+      ],
+      "read": "2026-12-16",
+      "licence": "Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/), as CASA's copyright page (https://www.casa.gov.au/about-us/about-website/copyright) gives it.",
+      "attribution": "© Civil Aviation Safety Authority.",
+      "changes": "The lessons and the planning matrix, read into JSON: each lesson's number, title and hours from the summary, its phase from the matrix, and the criteria the matrix plans for it, by the id and reference of the unit item each row matches. The matrix's key is kept word for word. The flight test is left out, and NTS2.2(c), graded in the matrix as well as its sub-items, is planned through its sub-items only."
+    }
+  ]
+}

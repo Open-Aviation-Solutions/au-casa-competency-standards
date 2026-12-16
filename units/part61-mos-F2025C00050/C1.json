@@ -1,0 +1,54 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "52998b74-ede9-55c1-99b2-b3a8039fdf4a",
+  "reference": "C1",
+  "title": "Communicating in the aviation environment",
+  "description": "This unit describes the standards for communicating effectively that apply to flight crew using aeronautical radios for the purposes of safely conducting flight operations.",
+  "elements": [
+    {
+      "id": "a010232d-5df0-52d2-989f-bce06eddedc2",
+      "reference": "C1.1",
+      "title": "Communicating face-to-face",
+      "lead_in": ["The person is able to communicate effectively in general English as follows:"],
+      "criteria": [
+        {"id": "476213e9-9cfd-56bf-9184-6a289e82d9b2", "reference": "C1.1(a)", "text": "pronounces words clearly, using an accent that does not cause difficulties in understanding;"},
+        {"id": "339a515d-0848-56c7-a6cc-e79968697e93", "reference": "C1.1(b)", "text": "conveys information in clearly structured sentences without confusion or ambiguity;"},
+        {"id": "644a9da2-d6a6-56d6-965a-ac8257a81270", "reference": "C1.1(c)", "text": "uses an extensive vocabulary to accurately communicate on general and technical topics, without excessive use of jargon, slang or colloquial language;"},
+        {"id": "a1d4e13a-5f7b-5722-81ea-511fc0a572a5", "reference": "C1.1(d)", "text": "speaks fluently without long pauses, repetition or excessive false starts;"},
+        {"id": "e044d025-fad2-56d6-961c-68dd4f62d9a2", "reference": "C1.1(e)", "text": "responds to communications with actions that demonstrate that the information has been received and understood;"},
+        {"id": "5beacb83-e040-5d4b-a16f-66b2c03e8750", "reference": "C1.1(f)", "text": "exchanges information clearly in a variety of situations with both expert and non-expert English speakers while giving and receiving timely and appropriate responses;"},
+        {"id": "755833a9-ab34-5f5e-9c54-d090cc6769e8", "reference": "C1.1(g)", "text": "uses appropriate techniques to validate communications."}
+      ]
+    },
+    {
+      "id": "4b70f597-1d12-5edc-bb64-5718f8119675",
+      "reference": "C1.2",
+      "title": "Operational communication using an aeronautical radio",
+      "lead_in": ["The person must be able to demonstrate her or his ability to communicate adequately for the purpose of conducting flying operations safely as follows:"],
+      "criteria": [
+        {"id": "f820e9e3-0831-5169-b001-830eac760815", "reference": "C1.2(a)", "text": "maintain effective communication with others on operational matters;"},
+        {"id": "5c2dc4d3-ae83-50ea-abb3-4afe763b49ac", "reference": "C1.2(b)", "text": "communicate effectively in unfamiliar, stressful or non-standard situations;"},
+        {"id": "2f47509c-e9f4-5ae0-849e-0e6d0ca2de2b", "reference": "C1.2(c)", "text": "apply the phonetic alphabet;"},
+        {"id": "89628286-5537-5e7b-b43a-9abb6bbcfd7f", "reference": "C1.2(d)", "text": "transmit numbers;"},
+        {"id": "58576b2e-a7ed-5f00-aa3d-bbb4d08c0571", "reference": "C1.2(e)", "text": "make appropriate transmissions using standard aviation phraseology;"},
+        {"id": "3859ba32-cda6-575a-aca2-3f8dc12e2f4f", "reference": "C1.2(f)", "text": "use plain English effectively when standard phraseology is inadequate;"},
+        {"id": "d76cf0ce-1269-5df3-8407-9ef4199ebc62", "reference": "C1.2(g)", "text": "receive appropriate responses to transmissions;"},
+        {"id": "0c0496a5-0f9d-52f5-a03e-39d735d89b17", "reference": "C1.2(h)", "text": "respond to transmissions and take appropriate action;"},
+        {"id": "235fb603-0d00-5cdf-a1ee-5ea1d8129aff", "reference": "C1.2(i)", "text": "recognise and manage communication errors and misunderstandings effectively;"},
+        {"id": "36e8ad13-51cc-5f18-89c2-dc49c07bbd0c", "reference": "C1.2(j)", "text": "seek clarification in the time available if a message is unclear or uncertainty exists;"},
+        {"id": "488fb5e4-ea4c-5db0-bbcb-a2a81ed9934f", "reference": "C1.2(k)", "text": "react appropriately to a variety of regional accents;"},
+        {"id": "4151a3fe-7eff-538f-ba81-460983a17a0d", "reference": "C1.2(l)", "text": "communicate effectively in unexpected, stressful or non-standard situations using standard phraseology or plan English."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "f76b2507-e159-504d-b8bf-72b78c38b899", "reference": "C1 3(a)", "text": "limited background noise associated with a typical work environment;"},
+    {"id": "dc88dc86-2b55-5f4c-a109-aee82e73e575", "reference": "C1 3(b)", "text": "aircraft environment in a routine operational setting;"},
+    {"id": "add724e5-d75a-5e2b-b93c-7a9d40ad89a1", "reference": "C1 3(c)", "text": "simulated conditions can be used;"},
+    {"id": "db190cdc-c800-567e-8ae6-28c4580983b6", "reference": "C1 3(d)", "text": "disruptions to normal communication patterns that might be encountered in an operational situation, including background noise, equipment malfunctions and other distractions."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "4cc2ce9d-5fdf-5c9a-a775-ab2cb1485982", "reference": "C1 4(a)", "text": "basic radiotelephony phraseology specified in the aeronautical information package (AIP) for visual flight rules (VFR) operations;"},
+    {"id": "fb9b3d5e-f4a5-5521-bb60-76888e8f7b30", "reference": "C1 4(b)", "text": "common aviation terminology."}
+  ]
+}

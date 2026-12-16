@@ -1,0 +1,235 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "e8eaa655-0c3d-5cea-969c-09f8328dc729",
+  "reference": "A3",
+  "title": "Control aeroplane in normal flight",
+  "description": "This unit describes the skills and knowledge required to control an aeroplane while performing normal flight manoeuvres.",
+  "elements": [
+    {
+      "id": "6f119c08-36e8-5652-9226-2a2a1f6a9390",
+      "reference": "A3.1",
+      "title": "Climb aeroplane",
+      "criteria": [
+        {"id": "7874ace2-44d2-5dbb-90f6-d104277446aa", "reference": "A3.1(a)", "text": "operate and monitor all aircraft systems when commencing, during, and completing a climbing flight manoeuvre;"},
+        {"id": "e8bae103-883c-5d2c-ba7b-97c32b665974", "reference": "A3.1(b)", "text": "adjust altimeter subscale according to applicable settings;"},
+        {"id": "1b3ac4ea-d258-5ae3-a971-80224fec6478", "reference": "A3.1(c)", "text": "identify and avoid terrain and traffic;"},
+        {
+          "id": "154d3244-b8fa-524e-8539-5dbaaf17b0ce",
+          "reference": "A3.1(d)",
+          "text": "for the following climbing manoeuvres select power, attitude and configuration as required for the flight path, balance and trim the aeroplane accurately, and apply smooth, coordinated control inputs to achieve the required flight tolerances that apply to the manoeuvre:",
+          "items": [
+            {"id": "2d75cb3c-4e17-5cd5-b716-155af640e577", "reference": "A3.1(d)(i)", "text": "cruise climb;"},
+            {"id": "9d7ba8da-94e4-5d5b-b466-51dc3329e66a", "reference": "A3.1(d)(ii)", "text": "best angle climb;"},
+            {"id": "99384a25-0700-5a13-9d05-a1f6cac404fd", "reference": "A3.1(d)(iii)", "text": "best rate climb;"}
+          ]
+        },
+        {"id": "2191ded6-896a-566a-9450-bb2f31d2d499", "reference": "A3.1(e)", "text": "anticipate level-off altitude and achieve straight and level flight."}
+      ]
+    },
+    {
+      "id": "10c246d8-bdb5-50e0-a6d5-e50d32de0d5d",
+      "reference": "A3.2",
+      "title": "Maintain straight and level flight",
+      "criteria": [
+        {"id": "f145e20d-fc01-54c7-8c89-681d78addbee", "reference": "A3.2(a)", "text": "operate and monitor all aircraft systems during straight and level flight manoeuvres;"},
+        {"id": "e6bc1e31-87f3-5cf3-9177-78e6b3f11d21", "reference": "A3.2(b)", "text": "adjust altimeter subscale according to applicable settings;"},
+        {"id": "2bfd8393-1efe-5b0b-83e5-5bbd76dd1aff", "reference": "A3.2(c)", "text": "identify and avoid terrain and traffic;"},
+        {
+          "id": "d46b2fb0-0d8b-569e-9d85-df2c90fa8993",
+          "reference": "A3.2(d)",
+          "text": "for the following straight and level manoeuvres select power, attitude and configuration as required for the flight path, balance and trim the aeroplane accurately, and apply smooth, coordinated control inputs to achieve the required flight tolerances that apply to the manoeuvre:",
+          "items": [
+            {"id": "4f697715-12a3-58d9-9975-ce41645f1c6e", "reference": "A3.2(d)(i)", "text": "at slow speed;"},
+            {"id": "f67aedfb-ee83-5129-8ec4-fc1b7ff07349", "reference": "A3.2(d)(ii)", "text": "at normal cruise;"},
+            {"id": "a63bbd1f-591f-574d-bd81-16ce204ccb54", "reference": "A3.2(d)(iii)", "text": "at high-speed cruise;"},
+            {"id": "084f9437-300f-5359-afa7-e50b974f96d1", "reference": "A3.2(d)(iv)", "text": "during acceleration and deceleration;"},
+            {"id": "ac9d23c0-4cf4-51ce-a139-8a29a59a6d62", "reference": "A3.2(d)(v)", "text": "except for the RPL, at maximum range;"},
+            {"id": "f54faf4c-96de-5b8d-af9d-ab226a2febbb", "reference": "A3.2(d)(vi)", "text": "except for the RPL, at maximum endurance;"},
+            {"id": "b4073e71-36a4-5260-bb1d-85721ca1d80c", "reference": "A3.2(d)(vii)", "text": "with flaps selected."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2f3ede30-c633-540c-9cdc-41abd87c5aca",
+      "reference": "A3.3",
+      "title": "Descend aeroplane",
+      "criteria": [
+        {"id": "e276b94a-3eeb-5d64-8e02-640220357d03", "reference": "A3.3(a)", "text": "operate and monitor all aircraft systems during descending flight manoeuvres;"},
+        {
+          "id": "ae70e3aa-2a5e-5eef-8d78-3ab1ac30992c",
+          "reference": "A3.3(b)",
+          "text": "for the following descending manoeuvres select power, attitude and configuration as required for the flight path, balance and trim the aeroplane accurately, and apply smooth, coordinated control inputs to achieve the required flight tolerances that apply to the manoeuvre:",
+          "items": [
+            {"id": "928a9c06-9e6f-5baa-ad27-619e3f1d0e27", "reference": "A3.3(b)(i)", "text": "glide;"},
+            {"id": "c5205fe0-0f1e-5200-9126-da990ddbbf5d", "reference": "A3.3(b)(ii)", "text": "powered;"},
+            {"id": "0f7f2c71-5635-5761-805f-df89116a2461", "reference": "A3.3(b)(iii)", "text": "approach configuration descent (flap and undercarriage);"}
+          ]
+        },
+        {"id": "161c2942-e826-5bb6-a71c-dff99177edc0", "reference": "A3.3(c)", "text": "anticipate level-off altitude and achieve straight and level flight."}
+      ]
+    },
+    {
+      "id": "f4ebdce4-2174-5131-b063-e5544b15e7aa",
+      "reference": "A3.4",
+      "title": "Turn aeroplane",
+      "criteria": [
+        {"id": "b36637c8-45b4-5906-a8d1-c2e7c2ba00f3", "reference": "A3.4(a)", "text": "operate and monitor all aircraft systems during turning flight manoeuvres;"},
+        {
+          "id": "50a2dc89-5353-58dc-bc61-bc9c12ac1242",
+          "reference": "A3.4(b)",
+          "text": "for the following turning manoeuvres select power, attitude and configuration as required for the flight path, balance and trim the aeroplane accurately, and apply smooth, coordinated control inputs to achieve the required flight tolerances that apply to the manoeuvre:",
+          "items": [
+            {"id": "fc30e644-aee4-55bc-838b-4e938696ab46", "reference": "A3.4(b)(i)", "text": "level turns;"},
+            {"id": "78cc1b24-0116-57bf-a6c9-cd3abe6640a1", "reference": "A3.4(b)(ii)", "text": "climbing turn;"},
+            {"id": "bdb66382-00af-54ff-9cf5-c92e6be70abb", "reference": "A3.4(b)(iii)", "text": "powered descending;"},
+            {"id": "342a7948-6871-5794-9710-08162fcdfa43", "reference": "A3.4(b)(iv)", "text": "gliding descending turn;"}
+          ]
+        },
+        {"id": "cc2e4372-19e0-5231-b693-41b165f55aff", "reference": "A3.4(c)", "text": "complete turn manoeuvre on a nominated heading or geographical feature;"},
+        {"id": "50e9d069-4dd6-5d99-9771-8f4bbc97d087", "reference": "A3.4(d)", "text": "turn aeroplane at varying rates to achieve specified tracks;"},
+        {"id": "c25c6fae-0e72-5ee0-ada8-c4c1c5a9666c", "reference": "A3.4(e)", "text": "manoeuvre aeroplane over specified tracks or geographical features."}
+      ]
+    },
+    {
+      "id": "9ec56740-7024-5f45-a378-7635a34159c6",
+      "reference": "A3.5",
+      "title": "Control aeroplane at slow speeds",
+      "criteria": [
+        {"id": "854e8f0a-8349-599f-a0f2-9ade4f17de8c", "reference": "A3.5(a)", "text": "complete pre-manoeuvre checks;"},
+        {"id": "24dd3399-88b2-576a-bd44-4f358fb0df2a", "reference": "A3.5(b)", "text": "operate and monitor all aircraft systems when operating the aeroplane at slow speed in straight and level, climbing, descending and turning flight;"},
+        {
+          "id": "ed261d0a-9768-548d-a818-f2e605226471",
+          "reference": "A3.5(c)",
+          "text": "except for multi-engine aeroplane operations, select power, attitude and configuration as required for the flight path, balance and trim the aeroplane accurately, and apply smooth, coordinated control inputs to achieve stable flight at the required flight tolerances that apply to the following:",
+          "items": [
+            {"id": "d41da8fd-8a5f-5284-aead-30eeff67cbba", "reference": "A3.5(c)(i)", "text": "minimum approach speed with flaps retracted;"},
+            {"id": "9f45326c-f2c2-5611-982d-4434f9d1f7ee", "reference": "A3.5(c)(ii)", "text": "minimum approach speed in approach configuration;"},
+            {"id": "63e09ccb-7cc9-55a7-8c91-b444b5ceafea", "reference": "A3.5(c)(iii)", "text": "flight at speeds just above stall warning activation or at the initial symptoms of stall;"}
+          ]
+        },
+        {"id": "22c44480-f3d8-586e-8fbf-16dea9f59e42", "reference": "A3.5(d)", "text": "except for multi-engine aeroplane operations, observe audible and visible stall warnings and recover aeroplane to controlled flight;"},
+        {"id": "c183f870-26e3-5a8e-8fde-c1a6b231274b", "reference": "A3.5(e)", "text": "recognise and respond positively to reduced effectiveness of controls during slow flight manoeuvres;"},
+        {"id": "328c8f9a-e4b6-51bd-85ba-71b1741fec47", "reference": "A3.5(f)", "text": "recognise the need to increase power while manoeuvring in slow flight to maintain nominated altitude and a margin of speed above the stall;"},
+        {"id": "137935ca-2351-5a59-83d3-b4d004d6fbb0", "reference": "A3.5(g)", "text": "transition from slow speed configuration, using take-off power to achieve nominated speed in excess of 1.5 Vs without loss of height."}
+      ]
+    },
+    {
+      "id": "bb2f5ee6-726f-5a76-996c-12d06d0f0b26",
+      "reference": "A3.6",
+      "title": "Perform circuits and approaches",
+      "criteria": [
+        {"id": "4a9d4b94-ad9f-54c6-8267-ed1fbe1da911", "reference": "A3.6(a)", "text": "operate and monitor all aircraft systems when operating the aeroplane in the circuit;"},
+        {
+          "id": "409fc1cb-e200-518a-8504-51943c0646d0",
+          "reference": "A3.6(b)",
+          "text": "in accordance with specific local procedures, safely perform a full circuit pattern (5 legs) by balancing and trimming the aeroplane accurately while applying smooth, coordinated control inputs to achieve the required flight tolerances specified for the flight path flown during traffic pattern manoeuvres as follows:",
+          "items": [
+            {"id": "4911430a-4286-5cc5-ae8e-7412287833bb", "reference": "A3.6(b)(i)", "text": "track upwind along extended centreline to 500 ft;"},
+            {"id": "d8f11f80-d8f6-5ce8-a40f-bdbe012fb370", "reference": "A3.6(b)(ii)", "text": "establish and maintain cross-wind leg tracking 90° to the runway;"},
+            {"id": "db1ebae9-4e73-5e26-907b-70acae18d787", "reference": "A3.6(b)(iii)", "text": "establish and maintain downwind leg tracking parallel to, and at a specified distance from, the runway at circuit height;"},
+            {"id": "599e86a5-7369-5f0e-8992-727abf0ac548", "reference": "A3.6(b)(iv)", "text": "establish base leg tracking 90° to the runway at a specified distance from the runway threshold;"}
+          ]
+        },
+        {"id": "52c15ce8-7dae-5959-a833-28b7ac162025", "reference": "A3.6(c)", "text": "perform checks as required throughout circuit;"},
+        {
+          "id": "6d085f98-7860-5f2d-8af1-c1786a113141",
+          "reference": "A3.6(d)",
+          "text": "establish the approach and landing configuration appropriate for the runway and meteorological conditions, and adjust the power plant controls as required for the following:",
+          "items": [
+            {"id": "5215b1b1-5684-55fd-b0f3-f18facfc8ae0", "reference": "A3.6(d)(i)", "text": "commence and control approach descent path;"},
+            {"id": "d2b2dd99-5b4e-5593-8599-9540310033fc", "reference": "A3.6(d)(ii)", "text": "adjust descent commencement point to take account of extended downwind leg or traffic adjustments;"},
+            {"id": "de293e67-1a3f-5a84-bbcc-114a46ab73a8", "reference": "A3.6(d)(iii)", "text": "align and maintain aircraft on final approach flight path with specified or appropriate runway;"},
+            {"id": "56046ef5-ece9-539a-9aaa-3bfc3f4e0b40", "reference": "A3.6(d)(iv)", "text": "set and maintain approach configuration not below 500 ft AGL;"},
+            {"id": "2bca3455-4885-5d73-8ed2-1b98ca0cb483", "reference": "A3.6(d)(v)", "text": "identify and maintain the nominated aiming point;"},
+            {"id": "2493d7af-62bf-5ce5-9a14-92b5b5b82f9e", "reference": "A3.6(d)(vi)", "text": "maintain a stabilised approach angle at the nominated airspeed not less than 1.3VS to the round-out height;"},
+            {"id": "1fd5d630-b10c-5dfc-9d0d-f3d0917a9dac", "reference": "A3.6(d)(vii)", "text": "verify existing wind conditions, make proper correction for drift, and maintain a precise ground track;"},
+            {"id": "e7d08622-e7b4-55ca-b857-ddb8ad0bd6a1", "reference": "A3.6(d)(viii)", "text": "apply speed allowances for wind gusts;"},
+            {"id": "8d002aee-4afb-5d25-b097-5f5a4b3036d0", "reference": "A3.6(d)(ix)", "text": "configure aeroplane for landing;"}
+          ]
+        },
+        {"id": "76228954-3b8b-5580-a918-3f3e913fc51d", "reference": "A3.6(e)", "text": "maintain aircraft separation and position in the circuit with reference to other aircraft traffic in the circuit area."}
+      ]
+    },
+    {
+      "id": "536d70ca-481b-555e-a11f-83576d368225",
+      "reference": "A3.7",
+      "title": "Local area airspace",
+      "criteria": [
+        {
+          "id": "f7747214-e620-5e38-83ea-15dd5b19bfcb",
+          "reference": "A3.7(a)",
+          "text": "using an appropriate chart, for the local area and circuit area:",
+          "items": [
+            {"id": "0e608f9a-5d02-5a41-b127-c7d92ac417ba", "reference": "A3.7(a)(i)", "text": "identify geographical features;"},
+            {"id": "9c184f3f-a285-50ce-8fdc-4cb41aebd44e", "reference": "A3.7(a)(ii)", "text": "identify geographical limits;"},
+            {"id": "743fe661-ba14-563f-9bb3-3f898c8e88c5", "reference": "A3.7(a)(iii)", "text": "identify restricted, controlled and uncontrolled airspace areas;"},
+            {"id": "d08a0ecc-f39d-5b43-854f-420caaa91d3a", "reference": "A3.7(a)(iv)", "text": "state local airspace limits;"},
+            {"id": "0a2d360e-9841-513d-ac23-7f45d00b0220", "reference": "A3.7(a)(v)", "text": "identify the transit route between the departure aerodrome and training area;"},
+            {"id": "5fdd8d8a-3b8f-529c-8c6c-08a7fc923541", "reference": "A3.7(a)(vi)", "text": "identify the geographical limits of the training area;"},
+            {"id": "33f14d82-6951-5cd9-ae88-d2d360d5f0db", "reference": "A3.7(a)(vii)", "text": "identify aerodromes and landing areas within the local area;"}
+          ]
+        },
+        {"id": "2eeeba0d-33b5-52d0-bb75-c996773a444f", "reference": "A3.7(b)", "text": "maintain orientation and pinpoint location by using geographical features and a local area chart;"},
+        {"id": "93bbe303-69b4-50dd-b4d1-f5e37104afb4", "reference": "A3.7(c)", "text": "transit from the circuit area and transit to the designated training area;"},
+        {"id": "852bf48c-9f06-55d8-9d16-c1b88dbad917", "reference": "A3.7(d)", "text": "operate safely within a transit lane (if applicable);"},
+        {"id": "1c6788d7-2368-56ea-a8da-2ca77d6e5187", "reference": "A3.7(e)", "text": "remain clear of restricted, controlled and other appropriately designated airspace;"},
+        {"id": "03d20bd0-e703-559d-a01d-77163168602d", "reference": "A3.7(f)", "text": "operate safely in the vicinity of local aerodromes and landing areas;"},
+        {"id": "8fdbb4e5-6754-5552-aa13-e13a53c6f9f4", "reference": "A3.7(g)", "text": "transit from the designated training area to the circuit area;"},
+        {"id": "30a0e5ca-2606-54a6-8c1b-d17701622773", "reference": "A3.7(h)", "text": "set QNH appropriately;"},
+        {"id": "992fa8cf-322e-55d2-a83d-2a9eff93f278", "reference": "A3.7(i)", "text": "correctly determine which runway is to be used for landing;"},
+        {"id": "f080989d-4150-5944-9517-73e4df418ea7", "reference": "A3.7(j)", "text": "ensure runway is serviceable and available;"},
+        {"id": "c09fc9eb-a48a-545f-8059-77b84b3d8648", "reference": "A3.7(k)", "text": "position aircraft for arrival into the circuit."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "ceac6570-b018-5c54-b9c6-9bdbc6ce176b", "reference": "A3 3(a)", "text": "activities are performed in accordance with published procedures;"},
+    {"id": "b1272e55-5339-57e2-affe-3566a1ea7ff8", "reference": "A3 3(b)", "text": "aeroplane with piston or turbine powerplant and propeller;"},
+    {"id": "40e3199c-d4cf-535a-af2d-0456f95dda03", "reference": "A3 3(c)", "text": "aircraft with fixed or retractable undercarriage;"},
+    {"id": "6846adad-f519-5111-a36c-d55b7d74caf0", "reference": "A3 3(d)", "text": "aircraft with or without flaps;"},
+    {"id": "72de077d-26b7-5d02-86e2-b7dd7afb79b3", "reference": "A3 3(e)", "text": "simulated hazardous weather;"},
+    {
+      "id": "5436dbe1-2582-585d-96ac-6936dec12c03",
+      "reference": "A3 3(f)",
+      "text": "approach and landing configurations:",
+      "items": [
+        {"id": "49e2cdb9-8ad2-56ea-9e65-f1c9816708c9", "reference": "A3 3(f)(i)", "text": "normal;"},
+        {"id": "2b9cdcc0-0436-59e7-ae37-7eccffb786b6", "reference": "A3 3(f)(ii)", "text": "flapless;"},
+        {"id": "1861bba2-bea3-5387-a319-3f2d5bee7acd", "reference": "A3 3(f)(iii)", "text": "glide;"}
+      ]
+    },
+    {
+      "id": "b4791f59-a891-521b-89b3-ef331623c7a8",
+      "reference": "A3 3(g)",
+      "text": "circuit patterns:",
+      "items": [
+        {"id": "68ec4ab5-0538-560c-9550-e0f6139bae05", "reference": "A3 3(g)(i)", "text": "normal 1,000 ft AGL circuit;"},
+        {"id": "b8024cb8-d867-5397-aa34-1e6e530a98dc", "reference": "A3 3(g)(ii)", "text": "low-level 500 ft AGL circuit;"},
+        {"id": "cda7907d-4aae-5ef1-97f8-089efe479e55", "reference": "A3 3(g)(iii)", "text": "full circuit pattern, including 5 legs;"},
+        {"id": "07eed4bd-f33d-54be-92ba-234b080bf0cf", "reference": "A3 3(g)(iv)", "text": "shortened circuit pattern;"}
+      ]
+    },
+    {"id": "34f0b8da-6c24-54f2-8406-e77dca742dac", "reference": "A3 3(h)", "text": "day VFR conditions;"},
+    {"id": "3fdaf315-020b-51d6-8c80-e3ebd943e1e8", "reference": "A3 3(i)", "text": "local area airspace limitations."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "cfecd492-192a-5d07-a0c5-724a317a7d49", "reference": "A3 4(a)", "text": "the primary effects of controls;"},
+    {"id": "0053f003-79c2-5c58-9fce-0f699b73a734", "reference": "A3 4(b)", "text": "the secondary effects of controls;"},
+    {"id": "d61b02fd-cfce-5b30-9763-c93ade9cd7ff", "reference": "A3 4(c)", "text": "the stall warning devices;"},
+    {"id": "153069c2-e249-5f2a-a510-946fba6a0c8c", "reference": "A3 4(d)", "text": "aircraft systems;"},
+    {"id": "d8750436-32a5-568f-9119-d8be13a245cf", "reference": "A3 4(e)", "text": "aircraft performance;"},
+    {"id": "5f63c807-6a33-5544-9f27-d8b2b30ececd", "reference": "A3 4(f)", "text": "aircraft weight and balance;"},
+    {"id": "55a86f97-d916-54ac-97a0-c30be537831d", "reference": "A3 4(g)", "text": "hazards when performing performance manoeuvres;"},
+    {"id": "1928bbbd-0553-5b07-8b7b-602260305761", "reference": "A3 4(h)", "text": "turning using a magnetic compass;"},
+    {"id": "f21222e2-293e-5e5c-83ad-73eaa686f1c4", "reference": "A3 4(i)", "text": "relationship between angle of bank, load factor and stall speed;"},
+    {"id": "643c7523-aca9-5097-ba71-0e6a2e21e08d", "reference": "A3 4(j)", "text": "relationship between induced drag and operating at slow speed;"},
+    {"id": "73d59b2d-e8c5-56cb-b867-b407d2d0cb31", "reference": "A3 4(k)", "text": "dangers associated with mechanical and wake turbulence;"},
+    {"id": "200ccb4b-2418-54cc-bb72-b69dfafc4b48", "reference": "A3 4(l)", "text": "engine considerations during prolonged climbing and descending;"},
+    {"id": "a6ab47c2-8cdd-5f5c-9972-41fe2bb1b2a4", "reference": "A3 4(m)", "text": "contents of the aircraft flight manual and pilot’s operating handbook;"},
+    {"id": "68980696-7093-590c-a9de-64a867d26d2c", "reference": "A3 4(n)", "text": "environmental conditions that represent VMC;"},
+    {"id": "df57bf82-f448-55ae-b70d-78dbb8a7de4b", "reference": "A3 4(o)", "text": "day VFR flight rules;"},
+    {"id": "0bf8d50c-15ed-59c6-878b-6c8ba11b3ebc", "reference": "A3 4(p)", "text": "local area operating procedures;"},
+    {"id": "c4e1b387-ce0c-51a8-a608-574f59fef65f", "reference": "A3 4(q)", "text": "relevant sections of the AIP."}
+  ]
+}

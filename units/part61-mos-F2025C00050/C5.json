@@ -1,0 +1,55 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "13c1fd82-d870-524e-8244-231f5fea6d22",
+  "reference": "C5",
+  "title": "Manage passengers and cargo",
+  "description": "This unit describes the skills and knowledge required to ensure the following:\n(a) passengers are safe, informed and controlled;\n(b) provision is made for passenger comfort and wellbeing;\n(c) cargo is managed.",
+  "elements": [
+    {
+      "id": "5f0fdcca-a595-54cf-bb73-b2292db4b34d",
+      "reference": "C5.1",
+      "title": "Manage passengers",
+      "criteria": [
+        {"id": "50356f8d-6327-5c15-8926-98627c2d518f", "reference": "C5.1(a)", "text": "supervise passenger safety;"},
+        {"id": "fc6778ab-0661-5467-b0cb-e99542b5e28e", "reference": "C5.1(b)", "text": "encourage passengers to participate in and contribute to the safe outcome of the flight;"},
+        {"id": "40d81141-5178-5f45-aff1-54838dd88998", "reference": "C5.1(c)", "text": "conduct pre-flight passenger safety briefing;"},
+        {"id": "3815e1b8-2c7e-5f0e-a397-0de31104b953", "reference": "C5.1(d)", "text": "ensure passengers are aware of, and avoid interference with, flight and systems controls;"},
+        {"id": "9ef3d18d-6da4-5e47-a761-a0dfbd59453a", "reference": "C5.1(e)", "text": "ensure passengers are aware of, and comply with, the use of seat harnesses;"},
+        {"id": "f8ee8759-6bbf-5efd-8857-e553f442a488", "reference": "C5.1(f)", "text": "ensure passengers are aware of the use of escape hatches, exits and emergency equipment on  board the aircraft;"},
+        {"id": "6e9a3ea0-6033-5d6d-94a9-298bbd69e10c", "reference": "C5.1(g)", "text": "manage passenger safety in the event of abnormal or in-flight emergency situations."}
+      ]
+    },
+    {
+      "id": "3fb1b087-ba0f-5205-8e63-3b8ef11fc99a",
+      "reference": "C5.2",
+      "title": "Aid and assist passengers",
+      "criteria": [
+        {"id": "8979f398-5843-5262-875f-e35b24351d4e", "reference": "C5.2(a)", "text": "establish and maintain clear communications with passengers;"},
+        {"id": "2abdb150-6343-55f6-975a-dfe1bfea281e", "reference": "C5.2(b)", "text": "assist with passenger comfort both when airside and in flight."}
+      ]
+    },
+    {
+      "id": "b8ec170a-0e9d-5cad-b398-51b36c4871a6",
+      "reference": "C5.3",
+      "title": "Manage cargo",
+      "criteria": [
+        {"id": "a02e4191-2e44-57ea-b651-71fdda7627a7", "reference": "C5.3(a)", "text": "manage loading, unloading and security of cargo during flight operations;"},
+        {"id": "c229aa58-077f-5cce-93ef-afd5eb8cd190", "reference": "C5.3(b)", "text": "identify dangerous goods and apply procedures to ensure safety and security."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "6f6a108e-80c2-5b09-854d-57f00f645a84", "reference": "C5 3(a)", "text": "activities are performed in accordance with published procedures;"},
+    {"id": "3c3f512a-cc1b-5641-af72-c0525690b95d", "reference": "C5 3(b)", "text": "single or multi-engine aircraft;"},
+    {"id": "126383c8-b719-5d1e-b4bf-c85e190cf5c9", "reference": "C5 3(c)", "text": "propeller wash, rotor wash and jet blast (may be simulated);"},
+    {"id": "41069e5c-033c-5e7b-a3e0-3b65c07c280e", "reference": "C5 3(d)", "text": "simulated abnormal or emergency situations;"},
+    {"id": "9241dd03-cc4c-5a78-9528-5916e2dc5261", "reference": "C5 3(e)", "text": "real or simulated passengers and cargo."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "5c8d1b8c-6766-5add-93df-a520dae32382", "reference": "C5 4(a)", "text": "managing passengers during abnormal or emergency situations;"},
+    {"id": "ce55db37-5f63-5d09-aefd-a502a4122a85", "reference": "C5 4(b)", "text": "local procedures for movement of passengers;"},
+    {"id": "50bb9288-a88d-5d0d-873b-0e01f345f3c1", "reference": "C5 4(c)", "text": "security requirements;"},
+    {"id": "64f5df3c-1857-599e-8b5b-0f5a8756bd10", "reference": "C5 4(d)", "text": "dangerous goods awareness;"},
+    {"id": "0851b5cd-3df1-5e96-a2e7-f1c822d2dbe8", "reference": "C5 4(e)", "text": "health and safety regulations and best practice."}
+  ]
+}

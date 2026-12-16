@@ -1,0 +1,150 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "eb1b87f7-564d-572a-ae90-7fd34a142844",
+  "reference": "A6",
+  "title": "Manage abnormal situations – single-engine aeroplanes",
+  "description": "This unit describes the skills and knowledge required to accurately assess an abnormal situation, reconfigure the aeroplane, control the aeroplane and execute appropriate manoeuvres to achieve a safe outcome with no injury to personnel or damage to the aeroplane or property.",
+  "elements": [
+    {
+      "id": "2a4212ad-3601-5622-8022-e521de786fad",
+      "reference": "A6.1",
+      "title": "Manage engine failure – take-off (simulated)",
+      "criteria": [
+        {"id": "5615e678-ed47-5c09-abfa-87556787eec2", "reference": "A6.1(a)", "text": "correctly identify an engine failure after take-off;"},
+        {"id": "93841e42-e345-5a2d-b3bf-3de3e2ca931d", "reference": "A6.1(b)", "text": "apply the highest priority to taking action to control the aeroplane;"},
+        {"id": "651515ba-cdc2-5bb4-8608-df07b066f991", "reference": "A6.1(c)", "text": "maintain control of aeroplane;"},
+        {"id": "110a4d42-bebe-5720-aaf2-1c92adf04786", "reference": "A6.1(d)", "text": "perform recall actions;"},
+        {"id": "b918930f-2263-5b96-b43e-044bf45095f9", "reference": "A6.1(e)", "text": "perform emergency actions as far as time permits;"},
+        {"id": "27509904-e37d-57f5-90b7-8dbcd01b1a26", "reference": "A6.1(f)", "text": "manoeuvre the aeroplane to achieve the safest possible outcome;"},
+        {"id": "56b4d169-8318-5815-b185-cf200377b610", "reference": "A6.1(g)", "text": "ensure passengers adopt brace position;"},
+        {"id": "0b456c23-5af0-580f-84ed-bdf1e60f91b2", "reference": "A6.1(h)", "text": "advise others such as ATS and other aircraft of intentions if time permits."}
+      ]
+    },
+    {
+      "id": "7ffe5084-0135-5246-83b6-7e81371daa62",
+      "reference": "A6.2",
+      "title": "Manage engine failure in the circuit area (simulated)",
+      "criteria": [
+        {"id": "8c61caa0-779d-54ec-94f9-9fd6fa83d68c", "reference": "A6.2(a)", "text": "correctly identify an engine failure during flight;"},
+        {"id": "cb6349b5-908d-5c48-8dd3-ce3104694c71", "reference": "A6.2(b)", "text": "apply the highest priority to taking action to control the aeroplane;"},
+        {"id": "1638c698-bc72-5cd6-bdc4-41a3ee38f319", "reference": "A6.2(c)", "text": "perform recall actions;"},
+        {"id": "27e3dbf5-9839-594c-9d01-71f373c4d1bd", "reference": "A6.2(d)", "text": "select a suitable landing area within gliding distance, on the aerodrome or elsewhere;"},
+        {"id": "e0e9a5b6-0df2-5f41-a96e-6c814b1b12a5", "reference": "A6.2(e)", "text": "perform emergency procedures and land the aeroplane if the engine cannot be restarted as time permits;"},
+        {"id": "8e3f501e-b0d3-51ad-afc4-2c2fd3a967f8", "reference": "A6.2(f)", "text": "advise ATS or other agencies capable of providing assistance of situation and intentions;"},
+        {"id": "ddc743a6-eb42-51d5-b7e8-b1737f078f52", "reference": "A6.2(g)", "text": "re-brief passengers about flight situation, brace position and harness security;"},
+        {"id": "213e3a62-2013-578c-a69d-8da109cd6fc0", "reference": "A6.2(h)", "text": "land the aeroplane ensuring safest outcome if an engine restart is not achieved."}
+      ]
+    },
+    {
+      "id": "14c09169-cc15-5be0-b81b-df89990cf003",
+      "reference": "A6.3",
+      "title": "Perform forced landing (simulated)",
+      "criteria": [
+        {
+          "id": "d589e9eb-1325-545a-b040-8673ef703f50",
+          "reference": "A6.3(a)",
+          "text": "after a simulated complete engine failure has occurred, without prior indications, carryout the following:",
+          "items": [
+            {"id": "2b13c853-f064-59f9-9cb7-b2eda2d218ab", "reference": "A6.3(a)(i)", "text": "identify complete power failure condition and control aeroplane;"},
+            {"id": "3db55d4d-8b9a-5729-a793-c496729a43d0", "reference": "A6.3(a)(ii)", "text": "perform immediate actions;"},
+            {"id": "8acc6fb1-3cb2-581d-b3dc-f78b76ba1b26", "reference": "A6.3(a)(iii)", "text": "formulate and describe a recovery plan, including selecting the most suitable landing area;"},
+            {"id": "015c52a1-f126-5347-a263-595ce20c9d6b", "reference": "A6.3(a)(iv)", "text": "establish optimal gliding flight path to position the aeroplane for a landing on the selected landing area;"},
+            {"id": "df161009-3f8c-5248-8792-b01ca57cc319", "reference": "A6.3(a)(v)", "text": "perform emergency procedures and land the aeroplane if the engine cannot be restarted as time permits;"},
+            {"id": "3d32df3f-1ac6-59b8-a9cb-974e9feaacc5", "reference": "A6.3(a)(vi)", "text": "advise ATS or other agencies capable of providing assistance of situation and intentions;"},
+            {"id": "670d7e73-50f2-57fe-b70a-523c8cf9b1f9", "reference": "A6.3(a)(vii)", "text": "re-brief passengers about flight situation, brace position and harness security;"},
+            {"id": "b1642aca-06e4-562d-91c6-f8566d58815c", "reference": "A6.3(a)(viii)", "text": "land the aeroplane ensuring safest outcome if an engine restart is not achieved;"}
+          ]
+        },
+        {
+          "id": "d42f9f90-20cf-525a-87da-56e6a151279d",
+          "reference": "A6.3(b)",
+          "text": "after a simulated partial engine failure has occurred, without prior indications, carryout the following:",
+          "items": [
+            {"id": "b8eaf6be-5a99-5537-a611-598d1b4f5602", "reference": "A6.3(b)(i)", "text": "identify partial power failure condition;"},
+            {"id": "12e70817-a8f6-5704-b96b-a391147fcb07", "reference": "A6.3(b)(ii)", "text": "perform recall actions;"},
+            {"id": "31608b9b-eab6-5fa9-8481-f681ea9e01a6", "reference": "A6.3(b)(iii)", "text": "adjust flight controls to re-establish flight path that maximises performance for partial power condition and maintain a safe airspeed margin above stall speed;"},
+            {"id": "04badf49-f297-5374-8e2d-00844b57adba", "reference": "A6.3(b)(iv)", "text": "establish radio communications where possible;"},
+            {"id": "ac30cdba-1e16-53ec-a4ec-1e57db205259", "reference": "A6.3(b)(v)", "text": "perform partial engine failure actions;"},
+            {"id": "c226ee9a-d832-5430-869b-97e53a511b80", "reference": "A6.3(b)(vi)", "text": "formulate a plan to recover aeroplane to a safe landing area or aerodrome, taking into account that partial failure might lead to a full power failure at any time;"},
+            {"id": "6e67db97-2ae9-5ff4-9bff-20fd210239ce", "reference": "A6.3(b)(vii)", "text": "manoeuvre the aeroplane to a selected landing area or aerodrome using the remaining power to establish an optimal aircraft position for a safe landing;"},
+            {"id": "c2643f20-dbdf-5352-bff1-0f83d5989e02", "reference": "A6.3(b)(viii)", "text": "advise ATS, or other agencies capable of providing assistance of situation and intentions;"},
+            {"id": "33df828c-9597-5d9b-812e-f068192213ad", "reference": "A6.3(b)(ix)", "text": "re-brief passengers about flight situation, brace position and harness security;"},
+            {"id": "36d6828b-5567-5fc6-949e-f3af7ebf5c6a", "reference": "A6.3(b)(x)", "text": "maintain a contingency plan for coping with a full power failure throughout the manoeuvre;"},
+            {"id": "9c8cee22-8078-5f70-bb1b-8cf4785e740c", "reference": "A6.3(b)(xi)", "text": "when a safe landing position is established, shut down and secure engine and aeroplane."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f9817f2-3a63-51fe-b298-3773cc39bcd2",
+      "reference": "A6.4",
+      "title": "Conduct precautionary search and landing (simulated condition)",
+      "criteria": [
+        {"id": "3d88581e-5d71-51f4-a78c-543cb848e2af", "reference": "A6.4(a)", "text": "assess flight circumstances and make an appropriate decision when to perform precautionary landing;"},
+        {"id": "79d85588-3c9d-54a4-9f77-135a9aef3ddb", "reference": "A6.4(b)", "text": "configure aeroplane for conditions;"},
+        {"id": "b4387cad-2fa7-53f0-b762-41e308800f33", "reference": "A6.4(c)", "text": "perform precautionary search procedure;"},
+        {
+          "id": "15995afc-0eb0-507d-8d86-c836ccb5ccdd",
+          "reference": "A6.4(d)",
+          "text": "select landing area, carryout an inspection and assess its suitability for landing, taking into account:",
+          "items": [
+            {"id": "6499babe-595b-5d5a-8c39-8f149b22dac8", "reference": "A6.4(d)(i)", "text": "unobstructed approach and overshoot paths;"},
+            {"id": "90cc90b9-3c97-513c-94d8-60e2de8e2cbe", "reference": "A6.4(d)(ii)", "text": "landing area length adequate for landing;"},
+            {"id": "a6aa5dcf-07b6-5d07-9c9a-6a66a124860b", "reference": "A6.4(d)(iii)", "text": "landing area surface is suitable for aeroplane type and clear of hazards;"}
+          ]
+        },
+        {"id": "f9673d4c-5dc7-5127-af3c-a9103801d039", "reference": "A6.4(e)", "text": "maintain orientation and visual contact with the landing area;"},
+        {"id": "b2381d13-a476-5b2f-89fa-745d20b0ba30", "reference": "A6.4(f)", "text": "advise ATS or other agencies capable of providing assistance of situation and intentions;"},
+        {"id": "aedfb2f7-bc25-5b44-95d7-b2750587fc85", "reference": "A6.4(g)", "text": "re-brief passengers about flight situation, brace position and harness security;"},
+        {"id": "3463d9da-b0d3-50c5-a275-3cfc17112059", "reference": "A6.4(h)", "text": "land and secure aircraft and manage passengers."}
+      ]
+    },
+    {
+      "id": "fa79e5d9-30f0-5860-b8bf-700feeeab844",
+      "reference": "A6.5",
+      "title": "Manage other abnormal situations (simulated)",
+      "criteria": [
+        {"id": "f9168645-1a8d-571e-9ca0-ae79a7049e8c", "reference": "A6.5(a)", "text": "correctly identify the situation and maintain safe control of the aeroplane at all times;"},
+        {"id": "a34f1e7d-d17b-52bc-9dfc-e07ede53707c", "reference": "A6.5(b)", "text": "manage abnormal and emergency situations in accordance with relevant emergency procedures and regulatory requirements;"},
+        {"id": "91f0cf72-4aff-5504-bf2f-01e5efae8a48", "reference": "A6.5(c)", "text": "follow appropriate emergency procedures while maintaining control of the aeroplane;"},
+        {"id": "ea982387-03ed-503a-b166-d98120bc0e00", "reference": "A6.5(d)", "text": "identify and conduct flight with an unreliable airspeed indication;"},
+        {"id": "47e4a8b3-07dc-5b08-a686-4e60a98d5e33", "reference": "A6.5(e)", "text": "correctly identify when an emergency evacuation of an aeroplane is required;"},
+        {"id": "7079e01c-9913-5800-99e0-31c006f99dde", "reference": "A6.5(f)", "text": "execute a simulated emergency evacuation of an aeroplane;"},
+        {"id": "174c19f3-0498-539e-9618-bb9fdce7f297", "reference": "A6.5(g)", "text": "advise ATS or other agencies capable of providing assistance of situation and intentions."}
+      ]
+    },
+    {
+      "id": "b1eb9292-17fd-5e47-8271-a15e0249074f",
+      "reference": "A6.6",
+      "title": "Recover from unusual flight attitudes",
+      "criteria": [
+        {"id": "ba520bc8-07c1-59a8-b1ce-bf8fe29b8225", "reference": "A6.6(a)", "text": "identify nose-high or nose-low unusual attitude flight condition;"},
+        {"id": "fc541ef0-fbde-5644-b22a-cf5d135499eb", "reference": "A6.6(b)", "text": "recover from nose-low or nose-high unusual attitudes by adjusting pitch, bank and power to resume controlled and balanced flight;"},
+        {"id": "0fa5f31a-6c84-54fa-b918-8eb9b92cf586", "reference": "A6.6(c)", "text": "apply controlled corrective action while maintaining aircraft performance within limits."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "8a8bd261-1bab-5dc6-a920-10bb17ed4861", "reference": "A6 3(a)", "text": "activities are performed in accordance with published procedures;"},
+    {"id": "3f3f7aae-cc01-5f7f-9db6-8a48a8d428e8", "reference": "A6 3(b)", "text": "single-engine aeroplane with piston or turbine powerplant and propeller;"},
+    {"id": "8938d56e-bcd8-5af7-8df0-8d73a470be48", "reference": "A6 3(c)", "text": "discontinue simulated manoeuvres that would be terminated by a forced landing when the assessor is satisfied that the landing standard would be achieved;"},
+    {"id": "397faaa3-b633-5327-962f-096fa04cb228", "reference": "A6 3(d)", "text": "day VFR conditions."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "2a9eb96e-edf1-5297-8fe6-2d38fcd02875", "reference": "A6 4(a)", "text": "engine failure scenarios and procedures for partial and complete power loss;"},
+    {"id": "69bcec3b-6b5d-5b62-95b7-7d20429f0f4b", "reference": "A6 4(b)", "text": "forced landing scenarios and procedures;"},
+    {"id": "7cfea97f-173e-5bfa-9c32-6274f67a6e14", "reference": "A6 4(c)", "text": "causes leading to precautionary landings;"},
+    {"id": "197cd7b8-a615-5f1c-ac2b-4f5394c66689", "reference": "A6 4(d)", "text": "judging descent profiles in various configurations;"},
+    {"id": "acdf35c3-c4ce-5b22-a988-8735e3e2d4f9", "reference": "A6 4(e)", "text": "prioritising activities during emergencies and non-normal situations;"},
+    {"id": "ea47d277-4b39-520d-981a-41718a14fc19", "reference": "A6 4(f)", "text": "ditching;"},
+    {"id": "5c7b9731-97ba-5905-aa26-25c1c9b2691f", "reference": "A6 4(g)", "text": "suitable fields for forced landings and precautionary landings;"},
+    {"id": "d5c1cf96-2e82-5c3f-82ce-b09a89a3f6d0", "reference": "A6 4(h)", "text": "considerations when practicing emergencies and non-normal operations;"},
+    {"id": "579188e0-f1ac-5f20-9c22-7ae1a59a1923", "reference": "A6 4(i)", "text": "aircraft performance in a glide (straight and turning);"},
+    {"id": "fada9b73-74f7-5190-95cf-1027aae966d4", "reference": "A6 4(j)", "text": "hazard of sideslip at low altitude;"},
+    {"id": "fad39613-c612-5880-8631-880a364b5be2", "reference": "A6 4(k)", "text": "effects of partial engine power on performance, flight profile, range and landing options;"},
+    {"id": "48fa8969-4dd5-56b4-b404-b8bcab74e968", "reference": "A6 4(l)", "text": "contents of the flight manual and pilot’s operating handbook;"},
+    {"id": "38d74e8a-ef6a-575f-a383-e37fbee8d088", "reference": "A6 4(m)", "text": "passenger control and briefing;"},
+    {"id": "b0f654eb-22a5-58fc-8d95-37f1358e4826", "reference": "A6 4(n)", "text": "VMC;"},
+    {"id": "3453ddf6-3492-55f7-bd4f-ebdba20e9517", "reference": "A6 4(o)", "text": "low-flying hazards."}
+  ]
+}

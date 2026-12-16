@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sample syllabus",
+  "description": "One version of one of CASA's sample syllabuses: `syllabuses/<source id>.json`. Its lessons, the scale of its planning matrix's key, and for each lesson the criteria it plans. Licensed under the Mozilla Public License 2.0 (https://mozilla.org/MPL/2.0/). What a schema cannot say (that the file is named for its source, that the lessons are numbered in order, that each criterion planned is in the units of `units_source` with that id and reference and has no sub-items, and that each standard is one of the scale's levels) is checked when the crate is built.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source", "units_source", "title", "description", "scale", "lessons"],
+  "properties": {
+    "source": {"description": "Its id in sources.json.", "type": "string"},
+    "units_source": {"description": "The id, in sources.json, of the MOS compilation its criteria are read through.", "type": "string"},
+    "title": {"type": "string", "minLength": 1},
+    "description": {"type": "string", "minLength": 1},
+    "scale": {
+      "description": "The performance standards of the matrix's key, word for word.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "heading", "levels", "final_standard"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+        "heading": {"type": "string", "minLength": 1},
+        "levels": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["level", "words"],
+            "properties": {
+              "level": {"type": "string", "pattern": "^[0-9][A-Z]?$"},
+              "words": {"type": "string", "minLength": 1}
+            }
+          }
+        },
+        "final_standard": {"description": "The level that is the final competency standard.", "type": "string"},
+        "notes": {"description": "The key's footnotes.", "type": "array", "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "lessons": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["number", "title", "phase", "dual_hours", "solo_hours", "instrument_hours", "planned"],
+        "properties": {
+          "number": {"type": "integer", "minimum": 1},
+          "title": {"type": "string", "minLength": 1},
+          "phase": {"type": "integer", "minimum": 1},
+          "dual_hours": {"type": "number", "minimum": 0},
+          "solo_hours": {"type": "number", "minimum": 0},
+          "instrument_hours": {"type": "number", "minimum": 0},
+          "planned": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["criterion", "reference"],
+              "properties": {
+                "criterion": {"description": "The criterion's id in the units.", "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"},
+                "reference": {"description": "Its reference in the units, for the reader.", "type": "string"},
+                "standard": {"description": "The standard required, one of the scale's levels.", "type": "string"},
+                "solo": {"description": "The matrix's `S`: practised solo in this lesson; not a grade.", "const": true}
+              },
+              "oneOf": [{"required": ["standard"]}, {"required": ["solo"]}]
+            }
+          }
+        }
+      }
+    }
+  }
+}
