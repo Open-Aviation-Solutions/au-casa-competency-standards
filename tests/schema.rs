@@ -87,6 +87,30 @@ fn the_unit_schema_refuses_an_id_that_is_not_a_uuidv5() {
 }
 
 #[test]
+fn the_unit_schema_accepts_the_labels_the_mos_runs_on_to() {
+    for label in [
+        "A3.2(za)",
+        "A3.2(zza)",
+        "A3.2(d)(xl)",
+        "A3.2(d)(ii)(ZA)",
+        "A3.2(d)(i)(ZZA)",
+    ] {
+        let mut unit = a3();
+        unit["elements"][1]["criteria"][3]["reference"] = json!(label);
+        assert!(validator("unit.schema.json").is_valid(&unit), "{label}");
+    }
+}
+
+#[test]
+fn the_unit_schema_refuses_labels_that_run_on_wrongly() {
+    for label in ["A3.2(aa)", "A3.2(?20)", "A3.2(d)(ab)", "A3.2(d)(i)(AA)"] {
+        let mut unit = a3();
+        unit["elements"][1]["criteria"][3]["reference"] = json!(label);
+        assert!(!validator("unit.schema.json").is_valid(&unit), "{label}");
+    }
+}
+
+#[test]
 fn the_unit_schema_refuses_a_reference_spelt_otherwise() {
     let mut unit = a3();
     unit["elements"][1]["criteria"][3]["reference"] = json!("A3.2.d");
