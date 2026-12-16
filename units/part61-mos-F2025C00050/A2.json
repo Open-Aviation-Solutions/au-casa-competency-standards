@@ -1,0 +1,99 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "e4b634c6-ba48-5a02-a91d-a4cb84c725d9",
+  "reference": "A2",
+  "title": "Take-off aeroplane",
+  "description": "This unit describes the skills and knowledge required to complete pre-take-off checks, take-off aeroplane into wind and in cross-wind conditions and perform after take-off checks in an aeroplane.",
+  "elements": [
+    {
+      "id": "bb40ed02-07d1-5fb2-962f-5e3eb8c46d45",
+      "reference": "A2.1",
+      "title": "Carry out pre-take-off procedures",
+      "criteria": [
+        {"id": "a9c78d33-c1de-551d-8538-9c63df9680cc", "reference": "A2.1(a)", "text": "correctly identify critical airspeeds, configurations, and emergency and abnormal procedures for normal and cross-wind take-offs;"},
+        {"id": "a61ecf41-36cc-5727-935d-72a13bd94e1a", "reference": "A2.1(b)", "text": "work out a plan of action, in advance, to ensure the safest outcome in the event of abnormal operations;"},
+        {"id": "65bdf7bf-ec78-52e9-8f12-84e6b484dad6", "reference": "A2.1(c)", "text": "verify and correctly apply correction for the existing wind component to the take-off performance;"},
+        {"id": "26bc4a6b-0bf4-5065-ae79-49c0cd29ca52", "reference": "A2.1(d)", "text": "perform all pre-take-off and line-up checks required by the aircraft checklist;"},
+        {"id": "550ef0fe-91fe-5c60-b3b9-3c0d717582a1", "reference": "A2.1(e)", "text": "ensure approach path is clear of conflicting traffic and other hazards before lining up for take-off;"},
+        {"id": "a1b99b7b-abf3-55c2-838c-e56c4758c685", "reference": "A2.1(f)", "text": "align the aeroplane on the runway centreline."}
+      ]
+    },
+    {
+      "id": "5633bcfd-b352-543b-ae50-715e53730479",
+      "reference": "A2.2",
+      "title": "Take off aeroplane",
+      "criteria": [
+        {"id": "ec9b9f95-2e90-5348-bfcf-206299eaf2be", "reference": "A2.2(a)", "text": "apply the controls correctly to maintain longitudinal alignment on the centreline of the runway, if appropriate, prior to initiating and during the take-off;"},
+        {"id": "ef6d65c1-a360-5b9f-9b5d-6a635f2f851e", "reference": "A2.2(b)", "text": "adjust the power controls taking into account the existing conditions;"},
+        {"id": "ce2e7ee7-99d9-5ca2-9ecb-7ca9d068211e", "reference": "A2.2(c)", "text": "monitor power controls, settings, and instruments during take-off to ensure all predetermined parameters are achieved and maintained;"},
+        {"id": "ae02ca57-cc1e-542f-9f87-1ee52a9ca121", "reference": "A2.2(d)", "text": "adjust the controls to attain the desired pitch attitude at the predetermined airspeed to attain the desired performance;"},
+        {"id": "51ec03ce-68b2-5281-a4d8-75855f243172", "reference": "A2.2(e)", "text": "perform the take-off applying the required pitch, roll and yaw inputs as appropriate in a smooth, coordinated manner;"},
+        {"id": "34280394-8583-580c-9b5a-b9945d7cf277", "reference": "A2.2(f)", "text": "trim the aeroplane accurately;"},
+        {"id": "c28a69de-5669-5d9e-951e-0e619bed7372", "reference": "A2.2(g)", "text": "perform gear and flap retractions, power adjustments (as applicable) and other required pilot-related activities;"},
+        {"id": "f264285a-e2fc-54b7-8f35-77954aff0c3a", "reference": "A2.2(h)", "text": "maintain flight path along the runway extended centreline;"},
+        {"id": "1721cdad-eb46-584f-8628-6cd7a26b4f69", "reference": "A2.2(i)", "text": "apply the applicable noise abatement and wake turbulence avoidance procedures;"},
+        {"id": "4c1fcb94-765c-5f74-87fa-be6bc4edf00e", "reference": "A2.2(j)", "text": "recognise take-off abnormalities and take appropriate action to reject take-off (can be simulated)."}
+      ]
+    },
+    {
+      "id": "d5d7565d-b785-52f5-8d5b-5ecab14b8899",
+      "reference": "A2.3",
+      "title": "Take off aeroplane in a cross-wind",
+      "criteria": [
+        {"id": "f3e6f3a2-d248-5c1f-8183-05b2b6f28d31", "reference": "A2.3(a)", "text": "perform a take-off in an aeroplane making appropriate adjustments for cross-wind conditions;"},
+        {"id": "4bc88a43-fb9f-58ab-995b-0af0c7333a98", "reference": "A2.3(b)", "text": "maintain the runway centreline and extended centreline."}
+      ]
+    },
+    {
+      "id": "1a72c104-6a01-56b7-93fc-ec82db3dcd70",
+      "reference": "A2.4",
+      "title": "Carryout after take-off procedures",
+      "criteria": [
+        {"id": "7d6b0285-3304-52b1-bc97-7459c69157a2", "reference": "A2.4(a)", "text": "perform after take-off checklist;"},
+        {"id": "5e80366c-71c9-53f5-bbaf-06bda4ce54a9", "reference": "A2.4(b)", "text": "maintain the appropriate climb segment at the nominated heading and airspeed;"},
+        {"id": "e1c52dcf-5a68-533a-8833-dccb44fdb8bd", "reference": "A2.4(c)", "text": "manoeuvre according to local and standard procedures;"},
+        {"id": "3d641089-9197-5325-9695-53d784f2fced", "reference": "A2.4(d)", "text": "maintain traffic separation."}
+      ]
+    },
+    {
+      "id": "0b40a956-0491-5e65-adec-97723aaaf6d1",
+      "reference": "A2.5",
+      "title": "Take-off aeroplane from ‘short field’",
+      "criteria": [
+        {"id": "f6b082fb-fd2b-54ea-809a-e7037f8f26de", "reference": "A2.5(a)", "text": "calculate take-off and landing performance in accordance with the aeroplane’s performance charts;"},
+        {"id": "8742f3f5-e5f0-54b0-8793-feaa596bcde5", "reference": "A2.5(b)", "text": "perform take-off aeroplane to achieve the minimum length take-off performance;"},
+        {"id": "93c3b32e-9459-5a81-bf19-efd94a805ae1", "reference": "A2.5(c)", "text": "perform take-off aeroplane to achieve the obstacle clearance parameters."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "4535ac98-3953-5d4f-b082-c4ff42c9a598", "reference": "A2 3(a)", "text": "activities are performed in accordance with published procedures;"},
+    {"id": "917f45ec-9227-5df5-8277-06453f74d9e3", "reference": "A2 3(b)", "text": "aeroplane with piston or turbine powerplant and propeller;"},
+    {"id": "9fe35c41-fdaa-59f6-8c53-d5a4c6e32639", "reference": "A2 3(c)", "text": "aircraft with nose wheel or tail wheel;"},
+    {"id": "9699527a-472b-53e3-9b3d-60cb2e955b58", "reference": "A2 3(d)", "text": "aircraft with fixed or retractable undercarriage;"},
+    {"id": "a80e2de3-cb71-59b8-8ef1-c440cd44ba5d", "reference": "A2 3(e)", "text": "aircraft with or without flaps;"},
+    {"id": "39b92578-030a-5951-ac64-545213480a4b", "reference": "A2 3(f)", "text": "sealed, gravel or grass runways and taxiways;"},
+    {"id": "3d758596-b3f2-51bc-bfff-adda4d3b1f14", "reference": "A2 3(g)", "text": "windsock located on aerodrome;"},
+    {"id": "e06cdb12-8ca8-59ac-9f2a-c22c2888d804", "reference": "A2 3(h)", "text": "engine start and shutdown malfunctions and emergencies covered by the aircraft flight manual;"},
+    {"id": "6869a879-d9a2-5fd2-b394-e38091aa38b4", "reference": "A2 3(i)", "text": "simulated hazardous weather;"},
+    {"id": "ad50dbb0-a6db-58ed-b820-dfe201a43ff7", "reference": "A2 3(j)", "text": "day VFR conditions;"},
+    {
+      "id": "969cccef-2e68-572c-a7bd-38fcec8fc1c0",
+      "reference": "A2 3(k)",
+      "text": "for take-off in cross-wind, the cross-wind component must be:",
+      "items": [
+        {"id": "82bc2450-aa2a-526d-a433-17b7d0baa242", "reference": "A2 3(k)(i)", "text": "for RPL, not more than 10 kts;"},
+        {"id": "59eb6bd4-abaa-59fd-9f4a-9efbd2d92759", "reference": "A2 3(k)(ii)", "text": "otherwise, 70% of the maximum permitted for the type of aeroplane being flown;"}
+      ]
+    },
+    {"id": "809eca18-43c2-5743-9d8a-beb94f48fee8", "reference": "A2 3(l)", "text": "local area operational limitations such as noise abatement and aerodrome curfews."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "32251ff0-c5ce-55a4-91c9-f477452c75ec", "reference": "A2 4(a)", "text": "obtaining or calculating the cross-wind and down or up wind components;"},
+    {"id": "1ceef2d8-df7a-5e2b-b830-7a5a9c9dce9e", "reference": "A2 4(b)", "text": "the factors affecting take-off and initial climb performance;"},
+    {"id": "3182e0aa-509d-554f-ae24-04a90b279dbc", "reference": "A2 4(c)", "text": "interpreting windsock indications and determining wind direction and speed;"},
+    {"id": "748966ba-a68d-5aeb-9ce6-f464f030bd13", "reference": "A2 4(d)", "text": "take-off distance required calculation;"},
+    {"id": "94db5502-399b-5b6c-a253-7852f248f395", "reference": "A2 4(e)", "text": "aerodrome charts and an ability to interpret them;"},
+    {"id": "01a81709-3a4c-5639-8a1e-958df8e42ab8", "reference": "A2 4(f)", "text": "local topographical charts to identify safe areas for engine-failure purposes and noise-abatement considerations."}
+  ]
+}

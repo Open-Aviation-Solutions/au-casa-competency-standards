@@ -1,0 +1,135 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "5534bb88-0449-5755-b658-aae5ae07fd7d",
+  "reference": "A5",
+  "title": "Aeroplane advanced manoeuvres",
+  "description": "This unit describes the skills and knowledge required to perform advanced manoeuvres in an aeroplane.",
+  "elements": [
+    {
+      "id": "2e31c85c-2e2f-5137-8d52-8958f20cfb48",
+      "reference": "A5.1",
+      "title": "Enter and recover from stall",
+      "criteria": [
+        {"id": "356bdc8d-8b17-5cbd-b49a-f498a734572d", "reference": "A5.1(a)", "text": "perform stalling pre-manoeuvre checks;"},
+        {"id": "9ab17a08-d274-5d29-8265-8863173a6907", "reference": "A5.1(b)", "text": "recognise symptoms of a stall;"},
+        {
+          "id": "8e63a257-cc9b-5b4b-8621-bd780986d103",
+          "reference": "A5.1(c)",
+          "text": "control the aeroplane by trimming and balancing accurately for slow flight and then applying the required pitch, roll and yaw inputs to enter and recover from the following:",
+          "items": [
+            {"id": "f905b198-607d-59b6-8a21-b728ea205d61", "reference": "A5.1(c)(i)", "text": "slow flight where initial symptoms of a stall become evident;"},
+            {"id": "91f4c276-276b-510f-b28d-8e94cdd14b3e", "reference": "A5.1(c)(ii)", "text": "stall, recovering without application of power;"},
+            {"id": "49970c35-c319-5aba-83ae-d1b7018527b0", "reference": "A5.1(c)(iii)", "text": "stall, recovering with full power applied (not required for multi-engine aeroplanes);"},
+            {
+              "id": "734674ee-4452-52e3-a1e4-c23b2c356a08",
+              "reference": "A5.1(c)(iv)",
+              "text": "stall under the following conditions:",
+              "items": [
+                {"id": "50690c22-dfa0-5368-8adc-765e4d404abb", "reference": "A5.1(c)(iv)(A)", "text": "straight and level flight;"},
+                {"id": "0c47e1f8-4aa8-5a9b-b555-ad054adedd6b", "reference": "A5.1(c)(iv)(B)", "text": "climbing flight (not required for multi-engine aeroplanes);"},
+                {"id": "7b9edf8d-1912-5817-93fa-b6208232ab73", "reference": "A5.1(c)(iv)(C)", "text": "descending flight (not required for multi-engine aeroplanes);"},
+                {"id": "867afdd8-8b44-55b5-89db-e4d8a08cd299", "reference": "A5.1(c)(iv)(D)", "text": "approach to land configuration;"},
+                {"id": "04ae87f1-453d-5ece-84ae-8605eba70ca2", "reference": "A5.1(c)(iv)(E)", "text": "turning flight (not required for multi-engine aeroplanes);"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2a798ee0-e5f6-5677-96b8-cb0e344bc2c8",
+          "reference": "A5.1(d)",
+          "text": "perform stall recovery including the following:",
+          "items": [
+            {"id": "47a5bd0d-c85b-5b9f-99d4-6ed80400e389", "reference": "A5.1(d)(i)", "text": "reduce angle of attack;"},
+            {"id": "eb0f8ba6-a285-53d6-9009-71b386bbdc5c", "reference": "A5.1(d)(ii)", "text": "prevent yaw;"},
+            {"id": "42014d67-146c-5a0a-98ac-5ec978e4ed19", "reference": "A5.1(d)(iii)", "text": "use available power and height to increase the aircraft energy state;"},
+            {"id": "077b19fa-ab0d-5cd7-be1f-55f75deb92c0", "reference": "A5.1(d)(iv)", "text": "avoid secondary stall;"},
+            {"id": "fd063636-b4ac-5f9e-8644-3c98e3ff171a", "reference": "A5.1(d)(v)", "text": "re-establish desired flight path and aircraft control with balanced control application;"}
+          ]
+        },
+        {"id": "461b99c2-4c39-5039-bb02-1eab09d0f028", "reference": "A5.1(e)", "text": "perform stall recovery in simulated partial and complete engine failure conditions;"},
+        {"id": "f969bd3d-9249-5dd1-b17c-34c1dbd3d3c1", "reference": "A5.1(f)", "text": "perform stall recovery at simulated low altitude."}
+      ]
+    },
+    {
+      "id": "fe6c5ec1-4ea6-5900-ad24-b4aa56db5396",
+      "reference": "A5.2",
+      "title": "Avoid spin",
+      "lead_in": ["This element only applies to a single-engine aeroplane:"],
+      "criteria": [
+        {"id": "30f6bf36-9f1a-57e9-be91-39eb1e285a3f", "reference": "A5.2(a)", "text": "perform stalling pre-manoeuvre checks;"},
+        {"id": "0b0735b3-89d5-5b5f-b24f-24c2cc53016c", "reference": "A5.2(b)", "text": "recognise wing drop at the stall;"},
+        {"id": "9e6a26d9-7fef-5b1a-a193-6298ad1bced7", "reference": "A5.2(c)", "text": "from balanced flight, recover from stall in the attitudes and configurations most likely to cause a wing drop;"},
+        {"id": "6cacb40d-ec2b-5b49-8585-93a2ea9e48aa", "reference": "A5.2(d)", "text": "perform recovery where the aeroplane exhibits a tendency to drop a wing at the stall, in accordance with paragraph (d) of subclause 2.1 (5.1 – Enter and recover from stall);"},
+        {"id": "af749fe0-6ef0-5453-9d7e-ad3112434e38", "reference": "A5.2(e)", "text": "perform stall recovery at simulated low altitude."}
+      ]
+    },
+    {
+      "id": "dae7b2e9-3660-510a-b74a-6af70fa56b7a",
+      "reference": "A5.3",
+      "title": "Turn aeroplane steeply",
+      "criteria": [
+        {"id": "8266e0ca-8262-5a53-966a-4109482fe33c", "reference": "A5.3(a)", "text": "pre-manoeuvre checks for steep turning;"},
+        {"id": "863baa5d-637e-551b-ac3c-c98242d45f62", "reference": "A5.3(b)", "text": "steep level turn using a nominated bank angle, ending on a nominated heading or geographical feature, without altitude change;"},
+        {"id": "8cc5ed60-8178-5f8d-b845-ce2bd05225ae", "reference": "A5.3(c)", "text": "steep descending turn using a nominated bank angle, ending on a nominated heading or geographical feature ending on a nominated altitude;"},
+        {"id": "df8dd5e9-6524-5903-94d6-ce9d79a501c4", "reference": "A5.3(d)", "text": "aeroplane operating limits are not exceeded."}
+      ]
+    },
+    {
+      "id": "81ae9fd3-59ca-5d18-ac40-e1116d3cf38c",
+      "reference": "A5.4",
+      "title": "Sideslip aeroplane (where flight manual permits)",
+      "criteria": [
+        {
+          "id": "de66f7c6-bbe6-5308-b9ef-a8fb55e94104",
+          "reference": "A5.4(a)",
+          "text": "straight sideslip:",
+          "items": [
+            {"id": "034c63a6-3b06-5eaa-ac4b-2ad5c46306eb", "reference": "A5.4(a)(i)", "text": "induce slip to achieve increased rate of descent while maintaining track and airspeed; and"},
+            {"id": "dd169c1b-33b1-5bb4-8e8e-232955463f5f", "reference": "A5.4(a)(ii)", "text": "adjust rate of descent by coordinating angle of bank and applied rudder;"}
+          ]
+        },
+        {"id": "42057fc9-c0fb-5b54-bc44-357522c5f22b", "reference": "A5.4(b)", "text": "sideslipping turn by adjusting the bank angle to turn through minimum heading change of 90° at constant airspeed using sideslip, and exiting the turn on a specified heading or geographical feature, within tolerance;"},
+        {"id": "aefd4312-42db-59c3-a3a3-4f3a7e196a3a", "reference": "A5.4(c)", "text": "recover from a sideslip and return the aeroplane to balanced flight."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "d24732e0-7872-5733-94a3-46a1a9208648", "reference": "A5 3(a)", "text": "activities are performed in accordance with published procedures;"},
+    {"id": "21d7c842-7933-5226-a4ba-e6f0d1778c73", "reference": "A5 3(b)", "text": "manoeuvres are performed within operating limits of aeroplane;"},
+    {"id": "2e798087-bd44-55d4-93f0-4366935edb75", "reference": "A5 3(c)", "text": "aeroplane with piston or turbine powerplant and propeller;"},
+    {"id": "f843e7a5-1e19-5e9e-9c0c-fc88e75b7bad", "reference": "A5 3(d)", "text": "aircraft with nose wheel or tail wheel;"},
+    {"id": "c9399b17-45d3-53f2-9030-fc333e5bad37", "reference": "A5 3(e)", "text": "aircraft with fixed or retractable undercarriage;"},
+    {"id": "02b8ed61-96d8-5198-9f4e-c55c3b9eedaa", "reference": "A5 3(f)", "text": "aircraft with or without flaps;"},
+    {"id": "29027b8b-daec-53bf-a900-973d291eacc5", "reference": "A5 3(g)", "text": "sealed, gravel or grass runways and taxiways;"},
+    {"id": "19b6c1a0-5223-5173-b13a-816e26093a8a", "reference": "A5 3(h)", "text": "windsock located on aerodrome;"},
+    {"id": "2e05ddbc-b1b7-5b10-9581-f33f0a8b7aeb", "reference": "A5 3(i)", "text": "simulated hazardous weather;"},
+    {"id": "67a486d0-cdfe-53f7-a0d8-03aeb774f091", "reference": "A5 3(j)", "text": "day VFR conditions;"},
+    {"id": "ff401839-622b-52d2-a45e-9404daaafec3", "reference": "A5 3(k)", "text": "local area operational limitations such as noise abatement and aerodrome curfews."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "d50184aa-c282-5287-ae0b-635a6ee5689d", "reference": "A5 4(a)", "text": "operational circumstances where steep turns are required;"},
+    {
+      "id": "42ab1876-9583-5e17-bfb3-2077e5bc8244",
+      "reference": "A5 4(b)",
+      "text": "aerodynamic and aeroplane operational considerations related to slow flight, sideslipping, stalling, spinning, steep turns, upset aeroplane states, including but not limited to the following:",
+      "items": [
+        {"id": "6a8686b9-7dea-58b6-bd98-4e90e8eb76ef", "reference": "A5 4(b)(i)", "text": "symptoms of approach to stall and throughout the stall manoeuvre until recovery;"},
+        {"id": "4382b8aa-de64-5585-92b4-ae6efd9b680f", "reference": "A5 4(b)(ii)", "text": "relationship between angle of attack and stall;"},
+        {"id": "7cf74e56-9a13-596a-9c7c-d6922ea41e04", "reference": "A5 4(b)(iii)", "text": "effects of weight, centre of gravity position, ‘g’ force and angle of attack;"},
+        {"id": "53cb789f-78e7-562c-b8c3-d2cf629fa6b9", "reference": "A5 4(b)(iv)", "text": "dangers of unbalanced flight;"},
+        {"id": "e6837494-9b6a-58bd-a674-c8dc755927d8", "reference": "A5 4(b)(v)", "text": "principle of stick and control and the point of stall;"},
+        {"id": "0a563494-f5bd-598d-b408-a00d1429ece4", "reference": "A5 4(b)(vi)", "text": "priority given to reduce angle of attack during stall manoeuvres;"},
+        {"id": "ab3de51a-057b-564d-a2d1-7e84e63cf75d", "reference": "A5 4(b)(vii)", "text": "loss of height is considered in relation to available height and energy state;"},
+        {"id": "d4121f04-b74b-5194-b99a-28cd5813bce8", "reference": "A5 4(b)(viii)", "text": "the technique of converting excess speed to height;"},
+        {"id": "32dd0abe-4f75-5445-bef7-d25dd0712ee1", "reference": "A5 4(b)(ix)", "text": "the technique of converting excess height to speed;"},
+        {"id": "10e010bf-f96c-52a7-ac74-005d42fb07a8", "reference": "A5 4(b)(x)", "text": "symmetrical and rolling ‘g’ force limitations;"},
+        {"id": "d827c1a2-c045-59f0-bf2e-8b709a67f393", "reference": "A5 4(b)(xi)", "text": "higher stall speeds when aeroplane is turning;"},
+        {"id": "8b0f0f46-00b8-5f3e-bc5c-520428034ac2", "reference": "A5 4(b)(xii)", "text": "effects on fuel, pitot and flap systems;"}
+      ]
+    },
+    {"id": "15d8bef9-d034-57e1-b103-bb5d70df2934", "reference": "A5 4(c)", "text": "contents of the flight manual and POH;"},
+    {"id": "9b2067f2-d0fd-5d11-abd9-a56e11634154", "reference": "A5 4(d)", "text": "environmental conditions that represent VMC;"},
+    {"id": "c03ce044-d152-5303-aa9e-7c462b70ca04", "reference": "A5 4(e)", "text": "day VFR flight rules;"},
+    {"id": "5d22334f-6095-52ba-8795-1e5164d7f88f", "reference": "A5 4(f)", "text": "relevant sections of the AIP."}
+  ]
+}

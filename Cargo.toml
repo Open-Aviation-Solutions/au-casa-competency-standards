@@ -1,0 +1,36 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+[package]
+name = "au-casa-competency-standards"
+version = "0.1.0"
+edition = "2021"
+license = "MPL-2.0 AND CC-BY-4.0"
+description = "CASA's Part 61 MOS units of competency and sample syllabuses, read into JSON with a stable id for each item, and built into Rust statics."
+repository = "https://github.com/Open-Aviation-Solutions/au-casa-competency-standards"
+readme = "README.md"
+include = [
+    "/src",
+    "/tests",
+    "/build.rs",
+    "/sources.json",
+    "/units",
+    "/syllabuses",
+    "/schemas",
+    "/README.md",
+    "/LICENSE",
+]
+
+# The data files are parsed by build.rs, when the crate is built, so no JSON
+# parser is in the crate itself, or in anything built from it.
+[build-dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+# For the tests that the data files fit their schemas.
+jsonschema = { version = "0.60", default-features = false }
+serde_json = "1"
+# For the test that each id is the UUIDv5 its first load made.
+uuid = { version = "1", features = ["v5"] }

@@ -1,0 +1,117 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "9847228b-43aa-5ebd-8330-0f64eb5c5b76",
+  "reference": "C3",
+  "title": "Operate aeronautical radio",
+  "description": "This unit describes the skills and knowledge required for a person to operate radiotelephone and intercom equipment under normal and emergency conditions.",
+  "elements": [
+    {
+      "id": "208b8356-0880-5df1-9179-b94ce78f06e4",
+      "reference": "C3.1",
+      "title": "Operate radio equipment",
+      "criteria": [
+        {"id": "0f4af43f-7d1d-5c4f-a4ce-9b6145727053", "reference": "C3.1(a)", "text": "confirm serviceability of radio equipment;"},
+        {"id": "edb73aaa-291d-5e4c-ad8d-7d57b97b4b1f", "reference": "C3.1(b)", "text": "conduct transmission and receipt of radio communications using appropriate procedures and phraseology;"},
+        {"id": "f8b8f72d-9ca0-5797-9645-f11836d05a83", "reference": "C3.1(c)", "text": "maintain a listening watch and respond appropriately to applicable transmissions;"},
+        {"id": "8a96aa9b-bf3f-51f4-8ae6-366fe4139199", "reference": "C3.1(d)", "text": "conduct appropriate emergency and urgency transmissions."}
+      ]
+    },
+    {
+      "id": "54a26561-d6bc-56af-bf61-0f200dfbf3a8",
+      "reference": "C3.2",
+      "title": "Manage R/T equipment malfunctions",
+      "criteria": [
+        {"id": "cb33775d-ae38-5a59-b345-79142d66884a", "reference": "C3.2(a)", "text": "perform radio failure procedures;"},
+        {"id": "357614fb-7aff-5b01-bea3-9b9889bd4c8e", "reference": "C3.2(b)", "text": "use fault finding procedures and perform corrective actions."}
+      ]
+    },
+    {
+      "id": "cc66f0db-3f86-5896-ba58-68e7d8c14aac",
+      "reference": "C3.3",
+      "title": "Operate transponder",
+      "criteria": [
+        {"id": "ee681dd0-ba94-50e3-aaec-0080abc32c60", "reference": "C3.3(a)", "text": "operate a transponder during normal, abnormal and emergency operations;"},
+        {"id": "1361890f-5e1a-545a-b5ee-5fa0e86790e5", "reference": "C3.3(b)", "text": "recall transponder emergency codes."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "97b42b7d-12bd-508a-9b8f-4338d35e1cb8", "reference": "C3 3(a)", "text": "activities are performed in accordance with published procedures;"},
+    {"id": "d274388a-3aab-5f41-bb95-a60b04633e3c", "reference": "C3 3(b)", "text": "aircraft fitted with a common radio system and transponder;"},
+    {"id": "179b5de9-e02a-522d-8a5b-40e97158163a", "reference": "C3 3(c)", "text": "VFR procedures."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "aa4caae2-468e-5b39-8a20-e5b8bda2d751", "reference": "C3 4(a)", "text": "the phonetic alphabet;"},
+    {"id": "410aef1a-a09d-5135-81d5-a8bbf32b3e3d", "reference": "C3 4(b)", "text": "documented radio procedures relevant to the VFR;"},
+    {
+      "id": "ca04071c-7c48-5dcf-96f0-ab0ecb1b24b1",
+      "reference": "C3 4(c)",
+      "text": "the components of an aeronautical radio system:",
+      "items": [
+        {"id": "40f0d712-78f2-50be-9d49-c27441933e61", "reference": "C3 4(c)(i)", "text": "power source or battery switch, radio master, microphone;"},
+        {"id": "22d3728c-c60e-56a7-aea9-8a33b2eb0db9", "reference": "C3 4(c)(ii)", "text": "transmitter;"},
+        {"id": "789031fc-da27-52ae-a8cc-06389dcf79cd", "reference": "C3 4(c)(iii)", "text": "receiver;"},
+        {"id": "d3c22f2a-4a2c-5875-af31-b420528a9b43", "reference": "C3 4(c)(iv)", "text": "antenna;"},
+        {"id": "caf4e604-38df-5d79-822b-603a2caff043", "reference": "C3 4(c)(v)", "text": "location of aerial antennas in buildings (except aircrew);"},
+        {"id": "c73ec664-4fab-5928-a715-8f06335427e9", "reference": "C3 4(c)(vi)", "text": "headphones and speaker;"},
+        {"id": "e93a7200-3ce1-5447-a803-52741928f217", "reference": "C3 4(c)(vii)", "text": "the procedures for using an aeronautical radio system;"},
+        {"id": "7b59857a-173e-51df-9aac-f242d57a84ff", "reference": "C3 4(c)(viii)", "text": "setting up an aeronautical radio (except aircrew);"},
+        {"id": "49377cfd-86ac-506b-b279-04eb7bb4718a", "reference": "C3 4(c)(ix)", "text": "use of radio transmit and receive selector switches (VHF, HF, I/C, PA);"},
+        {"id": "e087fee1-25b3-5cc7-9616-b3a3f3ef2bc6", "reference": "C3 4(c)(x)", "text": "turning a radio on and off;"},
+        {"id": "7cdb6375-88a1-51b8-b0f4-78b700aa6c06", "reference": "C3 4(c)(xi)", "text": "selecting correct frequencies;"},
+        {"id": "efd8e743-f66e-5a63-93c6-26c4f7f9169f", "reference": "C3 4(c)(xii)", "text": "use of squelch control;"},
+        {"id": "71a3fae0-c7b7-5d6e-aef8-8e491a8d97d6", "reference": "C3 4(c)(xiii)", "text": "correct use of a microphone;"}
+      ]
+    },
+    {
+      "id": "a2e34bea-c127-5c8a-97fb-999ed0a727e3",
+      "reference": "C3 4(d)",
+      "text": "characteristics of radio waves, wave propagation, transmission and reception (except aircrew):",
+      "items": [
+        {"id": "e1e22a7c-513e-5dd5-91d8-4b6371569b6f", "reference": "C3 4(d)(i)", "text": "radio frequency band ranges (MF, HF, VHF, UHF);"},
+        {"id": "414ecc52-7de2-5adc-aa60-7108a95cf498", "reference": "C3 4(d)(ii)", "text": "properties of radio waves;"},
+        {
+          "id": "1fba4dcc-9125-5c9e-b4e8-fd48e2bab225",
+          "reference": "C3 4(d)(iii)",
+          "text": "propagation of paths of radio waves:",
+          "items": [
+            {"id": "36e0725a-8331-58e1-aeb1-b55c2ea28c30", "reference": "C3 4(d)(iii)(A)", "text": "ground waves;"},
+            {"id": "88db385f-bae0-50f1-ab59-2610fac8dd6e", "reference": "C3 4(d)(iii)(B)", "text": "sky waves;"}
+          ]
+        },
+        {
+          "id": "c9d365be-e37f-52ab-a83b-75562c24f235",
+          "reference": "C3 4(d)(iv)",
+          "text": "factors affecting the propagation of radio waves:",
+          "items": [
+            {"id": "4079a540-b67a-520b-affa-00be03ac3757", "reference": "C3 4(d)(iv)(A)", "text": "terrain;"},
+            {"id": "1714ccd2-a699-5609-93b3-43bc6c5a90fd", "reference": "C3 4(d)(iv)(B)", "text": "Ionosphere;"},
+            {"id": "811bf28b-537a-5d88-9947-d8602e26753c", "reference": "C3 4(d)(iv)(C)", "text": "sun spot activity;"},
+            {"id": "85ab049d-0e63-5d16-87a8-2daeab4f8d52", "reference": "C3 4(d)(iv)(D)", "text": "interference from electrical equipment;"},
+            {"id": "249ad514-7a34-55f6-98f1-df2bf460e4b2", "reference": "C3 4(d)(iv)(E)", "text": "thunderstorms;"},
+            {"id": "c3178e3d-1862-54b0-8d95-78ecc2dd12eb", "reference": "C3 4(d)(iv)(F)", "text": "power attenuation;"}
+          ]
+        },
+        {
+          "id": "2c46b2b2-ff4a-50a3-a724-9c00fd9757fd",
+          "reference": "C3 4(d)(v)",
+          "text": "radio antennas:",
+          "items": [
+            {"id": "a3f8733a-2baa-55cc-a0c2-5048bae9894b", "reference": "C3 4(d)(v)(A)", "text": "characteristics of antennas;"},
+            {"id": "8c8ca3e6-ac59-5e4d-87c5-c85bf7e35078", "reference": "C3 4(d)(v)(B)", "text": "use of antennas;"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50a11de7-8ee5-5d9e-9a13-20795148500a",
+      "reference": "C3 4(e)",
+      "text": "the responsibilities of an aeronautical radio operator (except aircrew) for the following:",
+      "items": [
+        {"id": "7a6d9273-055b-54fa-838e-33e2b6d190aa", "reference": "C3 4(e)(i)", "text": "secrecy of communications;"},
+        {"id": "84df9bdf-1d8f-5f7f-8a16-d485cd9d7848", "reference": "C3 4(e)(ii)", "text": "unauthorised transmissions;"}
+      ]
+    },
+    {"id": "a2ea0964-61df-5445-a9b8-9b879afedf34", "reference": "C3 4(f)", "text": "light signals, including interpretation and actions required."}
+  ]
+}

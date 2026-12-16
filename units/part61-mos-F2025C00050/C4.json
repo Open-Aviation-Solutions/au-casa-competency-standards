@@ -1,0 +1,67 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "4a9978dd-1064-59aa-a335-6684b7d444ee",
+  "reference": "C4",
+  "title": "Manage fuel",
+  "description": "This unit describes the skills and knowledge required to effectively manage fuel for an aircraft operation.",
+  "elements": [
+    {
+      "id": "93e92d3a-c718-53d2-b972-5a3c359625d7",
+      "reference": "C4.1",
+      "title": "Plan fuel requirements",
+      "criteria": [
+        {"id": "0b445be5-c569-5a1b-b009-fc9adb95501f", "reference": "C4.1(a)", "text": "determine the required fuel reserves;"},
+        {"id": "1961cf43-ef4c-5274-9093-24062192352e", "reference": "C4.1(b)", "text": "determine the quantity of fuel required taking into account operational requirements and relevant abnormal or emergency conditions and contingencies;"},
+        {"id": "5bf067e7-acda-5f41-859c-94a396aadc4e", "reference": "C4.1(c)", "text": "determine the total fuel required for the flight."}
+      ]
+    },
+    {
+      "id": "eb50eff3-1dd4-5377-9374-a4304ecce751",
+      "reference": "C4.2",
+      "title": "Manage fuel system",
+      "criteria": [
+        {"id": "193e8d0b-6fd4-5c09-829d-a0ec7beb430f", "reference": "C4.2(a)", "text": "verify fuel quantity on-board aircraft prior to flight using 2 independent methods;"},
+        {"id": "aebe31f7-927d-5c4d-a1c6-bf018081ab1d", "reference": "C4.2(b)", "text": "ensure the fuel caps are secured;"},
+        {"id": "1e96cb73-a98e-554c-9c27-3a98a07702a2", "reference": "C4.2(c)", "text": "perform fuel quality check prior to flight;"},
+        {"id": "33901b36-ab1e-55d9-bcc9-0357fb05407a", "reference": "C4.2(d)", "text": "ensure fuel drain cocks are closed;"},
+        {"id": "58a879fc-fc24-5434-8715-54eeca802c37", "reference": "C4.2(e)", "text": "monitor fuel usage during the flight;"},
+        {"id": "8733b6c5-f61a-5e67-ae5e-18c88422f060", "reference": "C4.2(f)", "text": "accurately maintain fuel log;"},
+        {"id": "bfa66932-da7a-5c2f-a01c-6fd67e2dcf24", "reference": "C4.2(g)", "text": "calculate and state endurance at any point during flight;"},
+        {"id": "de1314a5-c299-5df4-8256-85d3671e48cb", "reference": "C4.2(h)", "text": "perform fuel tank changes correctly;"},
+        {"id": "a9fcae48-dce0-5d23-990f-97cd5ec4e751", "reference": "C4.2(i)", "text": "maintain fuel load within aircraft limits;"},
+        {"id": "131f4901-72be-5a58-9f8e-3c159c2abdae", "reference": "C4.2(j)", "text": "operate the fuel cross-feed system correctly (if fitted);"},
+        {"id": "ab74b20e-917e-5d7e-8bf5-a0414be9f474", "reference": "C4.2(k)", "text": "operate fuel pumps and engine controls correctly;"},
+        {"id": "0b2e9b0b-850f-5f63-be6b-94b216210cd6", "reference": "C4.2(l)", "text": "except for RPL and PPL, configure the aircraft correctly to achieve best range performance and correctly calculate the revised range of operation;"},
+        {"id": "0f54295d-8a12-5580-bd00-d8d98e69da8e", "reference": "C4.2(m)", "text": "configure the aircraft correctly to achieve best endurance performance and correctly calculate the revised operational endurance."}
+      ]
+    },
+    {
+      "id": "68d083fd-d653-5da4-9bcf-950d33872838",
+      "reference": "C4.3",
+      "title": "Refuel aircraft",
+      "criteria": [
+        {"id": "bf394775-053e-5b70-aa62-fa80492a8f24", "reference": "C4.3(a)", "text": "identify the correct type of fuel to be used;"},
+        {"id": "7f5de176-8b0f-5306-8432-7318aba115ee", "reference": "C4.3(b)", "text": "ensure aircraft is earthed prior to refuelling and defueling operations;"},
+        {"id": "078719a5-855f-5676-bfaf-020e497568bb", "reference": "C4.3(c)", "text": "correctly load and unload fuel;"},
+        {"id": "8361e67e-b23b-5681-b7e5-ba596d3d85ff", "reference": "C4.3(d)", "text": "ensure required fuel quantity is loaded;"},
+        {"id": "8701e75d-caab-5902-a857-994b49f60491", "reference": "C4.3(e)", "text": "ensure fuel caps are closed and secured after fuelling operations;"},
+        {"id": "7d29df2d-2d7d-5098-8e72-fe0091fd0893", "reference": "C4.3(f)", "text": "perform fuel quality checks."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "ed92a5a4-2b71-5206-9708-e86c8a355266", "reference": "C4 3(a)", "text": "activities are performed in accordance with published procedures;"},
+    {"id": "af3d926c-8065-56d7-9a92-11724ccb90cf", "reference": "C4 3(b)", "text": "aircraft of the applicable category;"},
+    {"id": "eeef8fd5-a550-5606-86e6-c0ee8fddd4f8", "reference": "C4 3(c)", "text": "VFR."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "be98e10e-fa04-59d1-927d-92d0241eef1b", "reference": "C4 4(a)", "text": "minimum fuel requirements for day VFR operations;"},
+    {"id": "30e58286-3701-54df-bcb1-fc4e4486f038", "reference": "C4 4(b)", "text": "fuel sources and fuel grades, including methods for identifying difference grades;"},
+    {"id": "ef62dbc2-a338-5763-b7ed-6ab53bcbc3aa", "reference": "C4 4(c)", "text": "methods of verifying the quantity of fuel on board an aircraft;"},
+    {"id": "b0efa810-eade-50db-b2af-c3ee8fcc1de0", "reference": "C4 4(d)", "text": "fire extinguishers that can be used for fuel-related fires, including requirements and how to use them in the event of a fire;"},
+    {"id": "5e114416-7131-56d7-9816-2a789af68c87", "reference": "C4 4(e)", "text": "location of refuelling places;"},
+    {"id": "f8cdd355-f510-5a32-badb-079e90834549", "reference": "C4 4(f)", "text": "limitations on using drum stock fuel;"},
+    {"id": "a9906b24-14df-5e86-90a8-50d4ee02b3d4", "reference": "C4 4(g)", "text": "health and safety requirements applicable to fuelling operations;"},
+    {"id": "ed6f398f-5a5d-53d8-9531-cc08b0762446", "reference": "C4 4(h)", "text": "variations to planned fuel consumption."}
+  ]
+}

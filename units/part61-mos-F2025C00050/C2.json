@@ -1,0 +1,86 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "dd3a6944-c9ce-517c-8c7b-863c751afea0",
+  "reference": "C2",
+  "title": "Perform pre- and post-flight actions and procedures",
+  "description": "This unit describes the skills and knowledge required for a person to conduct pre- and post-flight actions and procedures for an aircraft of the applicable category, class or type.",
+  "elements": [
+    {
+      "id": "f946dca1-9165-553e-8886-fb88513b9c44",
+      "reference": "C2.1",
+      "title": "Pre-flight actions and procedures",
+      "criteria": [
+        {"id": "6016424b-f0fd-5e15-8b1d-05179f7bf271", "reference": "C2.1(a)", "text": "complete all required pre-flight administration documentation;"},
+        {
+          "id": "f3b01442-c1fb-58b3-93f5-3b263400b14f",
+          "reference": "C2.1(b)",
+          "text": "obtain, interpret and apply information contained in the required pre-flight operational documentation, including to the following:",
+          "items": [
+            {"id": "560f7763-83b0-5b1b-ab3d-185fd6d2f0a1", "reference": "C2.1(b)(i)", "text": "minimum equipment list (MEL);"},
+            {"id": "8b9ac7f9-934a-5daf-aa7a-95ace012b2fb", "reference": "C2.1(b)(ii)", "text": "maintenance release;"},
+            {"id": "d0b23fcd-df35-59e6-b0f9-eb9063510a4e", "reference": "C2.1(b)(iii)", "text": "weather forecasts;"},
+            {"id": "64f55d43-01ec-5335-825c-622d95c3ff37", "reference": "C2.1(b)(iv)", "text": "local observations;"},
+            {"id": "24cd87a3-a050-5777-9a88-3a9d6fc8a18c", "reference": "C2.1(b)(v)", "text": "Notice to Airmen (NOTAM);"},
+            {"id": "29d4793c-bec3-5ca0-8e50-22c36d17077a", "reference": "C2.1(b)(vi)", "text": "global navigation satellite system (GNSS) receiver autonomous integrity monitoring (RAIM) information;"},
+            {"id": "ef7f6760-ddf2-5f33-8373-99a7f2eca2fa", "reference": "C2.1(b)(vii)", "text": "En Route Supplement Australia (ERSA);"},
+            {"id": "905308af-35fb-5d3e-8f44-2081d8ed7183", "reference": "C2.1(b)(viii)", "text": "Aeronautical Information Package (AIP);"}
+          ]
+        },
+        {"id": "190d791e-7b1d-572e-b9a3-0d8325a7983c", "reference": "C2.1(c)", "text": "identify special aerodrome procedures;"},
+        {"id": "bc8f1b89-72ae-5439-806d-93d22d8c0f1f", "reference": "C2.1(d)", "text": "identify all relevant radio and navigation aid facilities to be used during the flight (if applicable);"},
+        {"id": "60508e86-9236-516f-84a0-af78dba30d7c", "reference": "C2.1(e)", "text": "determine the suitability of the current and forecast weather conditions for the proposed flight;"},
+        {
+          "id": "71c1d4d2-bcc3-54f6-bcb7-d70d10ad943c",
+          "reference": "C2.1(f)",
+          "text": "using the aircraft documents, calculate the following for a given set of environmental and operational conditions:",
+          "items": [
+            {"id": "0c89bce0-8135-556a-8dfc-269868728872", "reference": "C2.1(f)(i)", "text": "weight and balance;"},
+            {"id": "8b92e323-84be-5d32-a65d-bcfbd05a9325", "reference": "C2.1(f)(ii)", "text": "in-ground and out-of-ground effect hover performance (rotorcraft only);"},
+            {"id": "b047823d-618b-50b7-8a5e-38c3964f1873", "reference": "C2.1(f)(iii)", "text": "take-off and landing performance;"},
+            {"id": "bbb32684-8287-54af-9689-72abe7431808", "reference": "C2.1(f)(iv)", "text": "fuel requirements;"}
+          ]
+        },
+        {"id": "00599581-7769-55a8-a571-1ecee81ccefe", "reference": "C2.1(g)", "text": "determine whether the aircraft is serviceable for the proposed flight."}
+      ]
+    },
+    {
+      "id": "bfb59e91-8374-52d3-b6f5-03fc0b29b290",
+      "reference": "C2.2",
+      "title": "Perform pre-fight inspection",
+      "lead_in": ["This element is not applicable when the training or assessment activity is being conducted in an FSTD that is approved for the training or assessment purpose."],
+      "criteria": [
+        {"id": "bfb514b1-ee6a-52bb-b6da-6c6eafd9e24f", "reference": "C2.2(a)", "text": "identify and secure equipment and documentation that is required for the flight;"},
+        {"id": "d8d17456-75ce-531e-9efd-a15e02d05f1e", "reference": "C2.2(b)", "text": "complete an internal and external check of the aircraft;"},
+        {"id": "2cb6ff4b-ff9b-5d33-b0ef-d3870c46740d", "reference": "C2.2(c)", "text": "identify all defects or damage to the aircraft;"},
+        {"id": "7d50fd5c-ddfc-5545-9cd7-f82b2ed54a40", "reference": "C2.2(d)", "text": "report to, and seek advice from, qualified personnel to determine the action required in relation to any identified defects or damage;"},
+        {"id": "39ca36c0-0a71-5a1d-9bdb-0157c2b568ce", "reference": "C2.2(e)", "text": "ensure all aircraft locking and securing devices, covers and bungs are removed and stowed securely;"},
+        {"id": "110c2808-b5dd-5525-b6ef-12613f7879c9", "reference": "C2.2(f)", "text": "certify the aircraft flight technical log entering any defects or endorsements to permissible unserviceabilities as appropriate;"},
+        {"id": "9a887445-76f9-5ffd-93ab-a3558181d6b2", "reference": "C2.2(g)", "text": "complete and certify the daily inspection (if authorised to do so)."}
+      ]
+    },
+    {
+      "id": "d33ed803-e97d-5c94-9e77-64959625671a",
+      "reference": "C2.3",
+      "title": "Post-flight actions and procedures",
+      "criteria": [
+        {"id": "d843523c-edd0-51bd-96aa-7e3ce05c5763", "reference": "C2.3(a)", "text": "shut down aircraft;"},
+        {"id": "6a70898e-3bd3-5f7b-b315-facec72a1583", "reference": "C2.3(b)", "text": "conduct post-flight inspection and secure the aircraft (if applicable);"},
+        {"id": "084fcabb-2650-5d64-93cc-ad907d311c8b", "reference": "C2.3(c)", "text": "complete all required post-flight administration documentation."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "772a2cf7-10cb-5a6b-8b12-05d96e4d6900", "reference": "C2 3(a)", "text": "an aircraft of the specified aircraft category;"},
+    {"id": "9c15b89d-1ad2-5537-858e-4a6f64fd625e", "reference": "C2 3(b)", "text": "any class or type of aircraft within that aircraft category;"},
+    {"id": "edc194d6-2625-5a73-ba08-0c0381492721", "reference": "C2 3(c)", "text": "activities are performed in accordance with published procedures"},
+    {"id": "d36b802d-cb90-59cc-96a8-d5de10b1f717", "reference": "C2 3(d)", "text": "alternatively, competency is demonstrated in an FSTD that is approved for the purpose."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "5ddf16bb-bd7b-510d-83f8-64285537d31c", "reference": "C2 4(a)", "text": "standard operating procedures for the category, and class or type of aircraft and the operator;"},
+    {"id": "3b30f19f-caa2-5caf-9aa3-c3a2d3103de9", "reference": "C2 4(b)", "text": "fuel requirements for day VFR flight operation;"},
+    {"id": "385c18f0-b0a0-5115-8135-34e17425ae30", "reference": "C2 4(c)", "text": "MEL;"},
+    {"id": "0ffabb16-3411-5662-9124-d1ff38c0ac65", "reference": "C2 4(d)", "text": "airworthiness requirements applicable to the aircraft category, and class or type;"},
+    {"id": "203c4ed0-bc7e-5a28-8107-5e23ca595846", "reference": "C2 4(e)", "text": "local weather patterns;"},
+    {"id": "034868c8-7b0b-58e0-9658-8226036ed1e9", "reference": "C2 4(f)", "text": "local aerodrome requirements."}
+  ]
+}

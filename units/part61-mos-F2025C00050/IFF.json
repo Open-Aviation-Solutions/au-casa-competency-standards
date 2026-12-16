@@ -1,0 +1,71 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "20deee22-19d1-59d9-ab06-c0ba9a1cf1a1",
+  "reference": "IFF",
+  "title": "Full instrument panel manoeuvres",
+  "description": "This unit describes the skills and knowledge required to perform normal flight manoeuvres using the full instrument panel.",
+  "elements": [
+    {
+      "id": "08ffaf40-88cd-5ac7-9b26-68e74710f72a",
+      "reference": "IFF.1",
+      "title": "Determine and monitor the serviceability of flight instruments and instrument power sources",
+      "criteria": [
+        {"id": "ff3d513e-37a2-5243-9781-a82443b3b88e", "reference": "IFF.1(a)", "text": "determine serviceability of flight and navigational instruments;"},
+        {"id": "def43fb6-56d8-51b3-919a-fe9edd81ee14", "reference": "IFF.1(b)", "text": "perform functional checks of flight and navigational instruments where applicable prior to take-off;"},
+        {"id": "9b69176f-d2f3-53b4-99af-7f2259d2ce9c", "reference": "IFF.1(c)", "text": "monitor flight instrument and instrument power sources and react to any warnings, unserviceability or erroneous indications."}
+      ]
+    },
+    {
+      "id": "98dc7b9f-1cb7-5398-91c7-ee2a38ddb1e4",
+      "reference": "IFF.2",
+      "title": "Perform manoeuvres using full instrument panel",
+      "criteria": [
+        {"id": "02f8ee50-9039-5ad3-a0e2-37ec310f5024", "reference": "IFF.2(a)", "text": "interpret flight instrument indications and apply procedures and techniques to achieve and maintain a specified flight path using the aircraft’s full instrument panel;"},
+        {
+          "id": "4f480ec0-7628-58aa-9925-c715f3cff573",
+          "reference": "IFF.2(b)",
+          "text": "except for RPL, set and maintain power and attitude by reference to the full instrument panel to achieve the following:",
+          "items": [
+            {"id": "681b6d5a-ee60-5308-92e9-adcab38c8339", "reference": "IFF.2(b)(i)", "text": "straight and level performance during normal cruise within the flight tolerances;"},
+            {"id": "363fd9ec-966f-5587-95a6-decbe98e4265", "reference": "IFF.2(b)(ii)", "text": "nominated climb performance within the flight tolerances;"},
+            {"id": "574ef3d8-16e0-538f-a2fe-fc1bed1d421b", "reference": "IFF.2(b)(iii)", "text": "descent performance within the flight tolerances;"}
+          ]
+        },
+        {"id": "bace626a-ca37-5b34-92a3-c41d52fc8291", "reference": "IFF.2(c)", "text": "set and maintain power and attitude by reference to the full instrument panel to establish a rate 1 turn onto a nominated heading within the flight tolerances."}
+      ]
+    },
+    {
+      "id": "5c048e5a-c9c2-5269-9a7c-e513c6178ca8",
+      "reference": "IFF.3",
+      "title": "Recover from upset situations and unusual attitudes",
+      "criteria": [
+        {"id": "1e6b0bb5-6a7d-50a2-aa7c-8bce1fcefd70", "reference": "IFF.3(a)", "text": "correctly identify upset situations and unusual attitudes under simulated IMC;"},
+        {
+          "id": "d985585b-99a4-5d2a-b6a6-2365ea3576d7",
+          "reference": "IFF.3(b)",
+          "text": "recover to controlled flight from upset situations and unusual attitudes under simulated IMC from any combination of the following aircraft states:",
+          "items": [
+            {"id": "f7cf99d9-875a-57d1-9c36-167821737695", "reference": "IFF.3(b)(i)", "text": "high and low-nose attitudes;"},
+            {"id": "7fa1dcef-2a64-5e0f-aed2-58a78c0d2926", "reference": "IFF.3(b)(ii)", "text": "varying angles of bank;"},
+            {"id": "6744c992-7278-5199-987f-4247f28da7f4", "reference": "IFF.3(b)(iii)", "text": "various power settings;"},
+            {"id": "539a96ba-0007-583e-bb64-5d5f8d50d9b0", "reference": "IFF.3(b)(iv)", "text": "various aircraft configurations;"},
+            {"id": "8dbc6fc3-6073-569f-b5a1-913cf5079109", "reference": "IFF.3(b)(v)", "text": "unbalanced flight."}
+          ]
+        }
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "7ad1b2c7-5676-5277-8639-2eab40e92ead", "reference": "IFF 3(a)", "text": "activities are performed in accordance with published procedures;"},
+    {"id": "970ef190-20e6-50e6-bbf4-d0f76bcfcc98", "reference": "IFF 3(b)", "text": "day VFR in variable weather conditions;"},
+    {"id": "da96f56f-31f6-500a-afe9-a56f5b0d10e7", "reference": "IFF 3(c)", "text": "for RPL, PPL, CPL licence and multi-engine aeroplane class rating training and assessment, day VFR simulated inadvertent entry into IMC with a level 180o turn to re-establish visual flight;"},
+    {"id": "76b63e2d-df9e-59af-af92-adc1b4ca4c38", "reference": "IFF 3(d)", "text": "VMC with simulated IMC;"},
+    {"id": "0647d36b-e9fc-55ca-9627-9ee1b6522b6a", "reference": "IFF 3(e)", "text": "IMC if conducted in a synthetic flight simulator device;"},
+    {"id": "9b8aa544-99ce-5aa5-b38b-1b98da7bff40", "reference": "IFF 3(f)", "text": "fitted flight instruments that are suitable for full panel instrument flight."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "3a2f29a0-1be4-5648-963a-5a8dfcde8be4", "reference": "IFF 4(a)", "text": "scan technique appropriate to fitted flight instruments and phase of flight;"},
+    {"id": "9b410bfb-9a3e-5599-ad4a-19b22e8e7643", "reference": "IFF 4(b)", "text": "attitude and power requirements to achieve specified flight profiles;"},
+    {"id": "de8ce531-0b15-5fc1-b070-319fd345b73e", "reference": "IFF 4(c)", "text": "instrument failure and warning systems fitted to the aeroplane."}
+  ]
+}

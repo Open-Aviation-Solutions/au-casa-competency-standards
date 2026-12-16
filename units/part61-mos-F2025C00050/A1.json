@@ -1,0 +1,79 @@
+{
+  "source": "part61-mos-F2025C00050",
+  "id": "5881fefe-50d5-5818-9739-b7d9608adf58",
+  "reference": "A1",
+  "title": "Control aeroplane on the ground",
+  "description": "This unit describes the skills and knowledge required to operate an aeroplane on the ground.",
+  "elements": [
+    {
+      "id": "a2187dc4-2e58-5e2e-a00a-1606c227baa6",
+      "reference": "A1.1",
+      "title": "Start and stop engine",
+      "criteria": [
+        {"id": "301fb2b1-5030-51af-9ee3-d810e5445615", "reference": "A1.1(a)", "text": "perform engine start and after start actions;"},
+        {"id": "9a57d165-fddf-5ec8-90e7-bc73e7fcc507", "reference": "A1.1(b)", "text": "perform engine shutdown and after shutdown actions;"},
+        {"id": "72f336fc-e75a-54f2-9612-006688c3b171", "reference": "A1.1(c)", "text": "manage engine start and shutdown malfunctions and emergencies;"},
+        {"id": "3e19aaa4-65b7-5fa4-ba1c-d1b016b205de", "reference": "A1.1(d)", "text": "considers ground surface in relation to contamination and propeller care during engine start and stop activities."}
+      ]
+    },
+    {
+      "id": "93b69322-4c7f-51bd-b34a-2ba848002d12",
+      "reference": "A1.2",
+      "title": "Taxi aeroplane",
+      "criteria": [
+        {"id": "1074d6f7-cbc5-51e8-822a-823d6d90c41d", "reference": "A1.2(a)", "text": "use aerodrome or landing area charts to taxi aircraft;"},
+        {"id": "e5e0ce39-542c-56b8-a3fd-0ad3643600ad", "reference": "A1.2(b)", "text": "comply with taxiway and other aerodrome markings, right-of-way rules and ATC or marshalling instructions when applicable;"},
+        {
+          "id": "41efe89d-2d0b-5cc3-9e4c-289b3bec7201",
+          "reference": "A1.2(c)",
+          "text": "perform applicable taxi checks, including the following:",
+          "items": [
+            {"id": "462a1a4b-82e8-5836-b380-c25bc022003c", "reference": "A1.2(c)(i)", "text": "brakes and steering function normally and take appropriate action in the event of a malfunction;"},
+            {"id": "3d1a42a7-4f0b-5c47-8ef6-a412421b06d4", "reference": "A1.2(c)(ii)", "text": "instruments for correct readings;"},
+            {"id": "b637fbc9-d9fe-5808-baa8-8b7fb75a3f77", "reference": "A1.2(c)(iii)", "text": "altimeter setting;"}
+          ]
+        },
+        {"id": "fff19c00-6a03-5e67-9acd-e330d1e7c497", "reference": "A1.2(d)", "text": "maintain safe taxi speed and control of the aircraft;"},
+        {"id": "40338bee-44b5-5bbf-a0ae-7e7ea1646ae8", "reference": "A1.2(e)", "text": "maintain safe spacing from other aircraft, obstructions, and persons;"},
+        {"id": "d121b632-c920-5168-a55b-e56547a4d57f", "reference": "A1.2(f)", "text": "maintain the aircraft on the taxiway centreline;"},
+        {"id": "b400f96b-e010-50f9-9cfd-93027a33f583", "reference": "A1.2(g)", "text": "avoid causing a hazard to other aircraft, objects or persons;"},
+        {"id": "e9b195a0-aedd-596e-81c1-fec87dff0fa8", "reference": "A1.2(h)", "text": "correct handling techniques are applied to take into account wind from all 4 quadrants;"},
+        {"id": "7da68cea-3ea5-529b-b949-a239a2f74dd8", "reference": "A1.2(i)", "text": "correctly manage the engine during taxi manoeuvres."}
+      ]
+    }
+  ],
+  "range_of_variables": [
+    {"id": "fc28ce15-14c1-5b2e-9b48-ecd4a60e6d17", "reference": "A1 3(a)", "text": "activities are performed in accordance with published procedures;"},
+    {"id": "5241a87b-b296-51a5-a07d-d2e82240403e", "reference": "A1 3(b)", "text": "single-engine aeroplane with propeller;"},
+    {"id": "0ae923aa-dbae-5d03-93c7-a71a1f650a1e", "reference": "A1 3(c)", "text": "aircraft with undercarriage and flaps;"},
+    {"id": "96e7e59f-b50e-5465-b7df-9be82d93a6fe", "reference": "A1 3(d)", "text": "windsock located on the aerodrome;"},
+    {"id": "1c549408-3e72-5b4a-8c77-1b3a0ac57111", "reference": "A1 3(e)", "text": "sufficient wind that requires control adjustment (may be simulated);"},
+    {"id": "56452c73-25a9-5fd3-be4e-69dfa0ccd3ff", "reference": "A1 3(f)", "text": "hazardous weather (may be simulated);"},
+    {"id": "a272c0bd-e5f8-5bec-99fd-6ec98f361817", "reference": "A1 3(g)", "text": "day VFR conditions;"},
+    {"id": "0dccc13d-2aee-5ab5-b769-3893800c5e60", "reference": "A1 3(h)", "text": "local area operational limitations such as noise abatement and aerodrome curfews (may be simulated)."}
+  ],
+  "underpinning_knowledge": [
+    {"id": "a638653d-41e1-5802-9475-462612b9f21f", "reference": "A1 4(a)", "text": "typical single-engine aeroplane aircraft systems;"},
+    {"id": "87c2d54e-9376-59d6-98bc-f7288c54c546", "reference": "A1 4(b)", "text": "differences between normally aspirated and fuel-injected systems;"},
+    {"id": "b52c7016-54c7-5a99-83e6-1ec95e3fab6d", "reference": "A1 4(c)", "text": "carburettor icing;"},
+    {"id": "0b75b30a-6457-528b-934d-867d088db545", "reference": "A1 4(d)", "text": "the cause and effect of fuel vaporisation;"},
+    {"id": "84366845-531e-5f40-88da-fea0d4bab9a8", "reference": "A1 4(e)", "text": "typical aircraft performance characteristics of single-engine aeroplanes and the effects of local weather conditions on performance;"},
+    {"id": "5adb97af-607c-54d2-ab7a-f835dd98781d", "reference": "A1 4(f)", "text": "aircraft weight and balance and the how to calculate aircraft centre of gravity;"},
+    {"id": "a67eaa9f-c0df-538a-9ae5-14615d81048f", "reference": "A1 4(g)", "text": "the contents of the flight manual and POH for the aircraft being flown;"},
+    {"id": "d2575475-2ee3-5593-9f8b-3169211470b5", "reference": "A1 4(h)", "text": "the environmental conditions that represent VMC;"},
+    {"id": "45c26e4f-668d-582d-a96d-bea7c57e3d14", "reference": "A1 4(i)", "text": "propeller wash, rotor wash and jet blast and how they affect other aircraft;"},
+    {"id": "a7835f45-0179-5791-98dc-3e4d1f600917", "reference": "A1 4(j)", "text": "the day VFR flight rules;"},
+    {
+      "id": "a1fa901a-bf3a-5136-ba13-99cbcaa7be7c",
+      "reference": "A1 4(k)",
+      "text": "the meaning of:",
+      "items": [
+        {"id": "9d1c29d4-370d-50db-8f49-5f8a794f4993", "reference": "A1 4(k)(i)", "text": "light and marshalling signals;"},
+        {"id": "8b7951cc-4c9e-55b7-b13e-a466c4b5244c", "reference": "A1 4(k)(ii)", "text": "aerodrome markings, signals and local procedures;"}
+      ]
+    },
+    {"id": "57d5088c-fce5-582d-911a-2ee17ec92532", "reference": "A1 4(l)", "text": "care of propellers;"},
+    {"id": "de773452-c9a1-51a6-93bd-977cb6e1e4e2", "reference": "A1 4(m)", "text": "the actions to be taken in the event of a brake or tyre or steering failure;"},
+    {"id": "fc3ae2f7-68c9-590d-b4e6-b7b74f5f6fc8", "reference": "A1 4(n)", "text": "the relevant sections of the AIP."}
+  ]
+}
