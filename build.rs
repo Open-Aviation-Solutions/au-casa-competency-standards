@@ -20,6 +20,10 @@ use std::{env, fs, process};
 
 use serde::Deserialize;
 
+#[path = "build/marker.rs"]
+mod marker;
+use marker::marker;
+
 #[derive(Deserialize)]
 #[serde(deny_unknown_fields)]
 struct Sources {
@@ -282,29 +286,6 @@ fn check_sources(sources: &[Source], errors: &mut Vec<String>) {
     }
 }
 
-/// The letters the MOS numbers items with at each depth: (a), (i), (A).
-fn marker(depth: usize, index: usize) -> String {
-    const ROMAN: [&str; 20] = [
-        "i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii", "xiii", "xiv",
-        "xv", "xvi", "xvii", "xviii", "xix", "xx",
-    ];
-    let letter = |base: u8, i: usize| {
-        let mut s = String::new();
-        if i >= 26 {
-            s.push(char::from(base + (i / 26 - 1) as u8));
-        }
-        s.push(char::from(base + (i % 26) as u8));
-        s
-    };
-    match depth {
-        0 => letter(b'a', index),
-        1 => ROMAN
-            .get(index)
-            .map_or_else(|| format!("?{index}"), |r| r.to_string()),
-        _ => letter(b'A', index),
-    }
-}
-
 fn check_unit(unit: &Unit, at: &str, errors: &mut Vec<String>) {
     for (n, element) in unit.elements.iter().enumerate() {
         let expected = format!("{}.{}", unit.reference, n + 1);
@@ -334,7 +315,14 @@ fn check_unit(unit: &Unit, at: &str, errors: &mut Vec<String>) {
 
 fn check_items(items: &[Item], parent: &str, depth: usize, at: &str, errors: &mut Vec<String>) {
     for (i, item) in items.iter().enumerate() {
-        let expected = format!("{parent}({})", marker(depth, i));
+        let label = match marker(depth, i) {
+            Ok(label) => label,
+            Err(e) => {
+                errors.push(format!("{at}: {parent}: {e}"));
+                continue;
+            }
+        };
+        let expected = format!("{parent}({label})");
         if item.reference != expected {
             errors.push(format!(
                 "{at}: item {} should be {expected}",
